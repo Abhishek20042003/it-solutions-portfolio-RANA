@@ -1,6 +1,13 @@
 import { Users, CheckCircle, Zap, ArrowRight } from "lucide-react";
+import React, { useState } from "react";
 
 export default function ContactSection() {
+  const [formData, setFormData] = useState({
+    fullName: "",
+    email: "",
+    companyName: "",
+    projectDetails: "",
+  });
   const handleSubmitForm = (e) => {
     e.preventDefault();
     // Handle form submission logic here
@@ -21,6 +28,7 @@ export default function ContactSection() {
       alert("Please fill in all required fields.");
       return;
     }
+    setFormData({ fullName, email, companyName, projectDetails });
 
     alert("Thank you for reaching out! We will get back to you soon.");
     e.target.reset();
