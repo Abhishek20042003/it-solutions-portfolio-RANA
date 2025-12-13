@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import ServiceCard from "./components/ServiceCard";
@@ -9,16 +9,18 @@ import Footer from "./components/Footer";
 import OurProcess from "./components/OurProcess";
 import ContactSection from "./components/ContactSection";
 function App() {
+  const [theme, setTheme] = useState(false);
+
   return (
     <div>
-      <Navbar />
-      <HeroSection />
-      <ServiceCard />
-      <AdditionBenefits />
-      <SolutionCard />
-      <AboutUs />
-      <OurProcess />
-      <ContactSection />
+      <Navbar theme={theme} setTheme={setTheme} />
+      <HeroSection theme={theme} />
+      <ServiceCard theme={theme} />
+      <AdditionBenefits theme={theme} />
+      <SolutionCard theme={theme} />
+      <AboutUs theme={theme} />
+      <OurProcess theme={theme} />
+      <ContactSection theme={theme} />
       <Footer />
     </div>
   );

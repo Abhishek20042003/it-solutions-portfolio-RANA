@@ -37,11 +37,13 @@ const services = [
   },
 ];
 
-const SolutionCard = () => {
+const SolutionCard = ({ theme }) => {
   return (
-    <section className="bg-white py-10">
+    <section className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-10`}>
       <div className="max-w-7xl mx-auto px-6">
-        <section className="bg-white py-20 px-6">
+        <section
+          className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-20 px-6`}
+        >
           <div className="max-w-4xl mx-auto text-center">
             {/* Badge */}
             <span className="inline-block mb-6 rounded-full bg-blue-100 px-5 py-2 text-sm font-medium text-blue-600">
@@ -49,12 +51,20 @@ const SolutionCard = () => {
             </span>
 
             {/* Heading */}
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            <h1
+              className={`text-4xl md:text-5xl font-bold ${
+                theme ? "text-white" : "text-gray-900"
+              } mb-6`}
+            >
               Custom Platform Development
             </h1>
 
             {/* Description */}
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+            <p
+              className={`text-lg ${
+                theme ? "text-gray-300" : "text-gray-600"
+              } max-w-3xl mx-auto`}
+            >
               We build powerful, scalable platforms tailored to your industry
               and business model.
             </p>
@@ -64,7 +74,9 @@ const SolutionCard = () => {
           {services.map((item, index) => (
             <div
               key={index}
-              className="group bg-white border border-gray-200 rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+              className={`group ${
+                theme ? "bg-[#1c26368a]" : "bg-white"
+              } border border-gray-200 rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl`}
             >
               {/* Image */}
               <div className="overflow-hidden">
@@ -77,18 +89,29 @@ const SolutionCard = () => {
 
               {/* Content */}
               <div className="p-8">
-                <h3 className="text-xl font-semibold text-gray-900">
+                <h3
+                  className={`text-xl font-semibold ${
+                    theme ? "text-white" : "text-gray-900"
+                  }`}
+                >
                   {item.title}
                 </h3>
 
-                <p className="mt-3 text-gray-600">{item.desc}</p>
-
+                <p
+                  className={`mt-3 ${
+                    theme ? "text-gray-300" : "text-gray-600"
+                  }`}
+                >
+                  {item.desc}
+                </p>
                 {/* Bullet Points */}
                 <ul className="mt-6 space-y-3">
                   {item.points.map((point, i) => (
                     <li
                       key={i}
-                      className="flex items-start gap-3 text-gray-600"
+                      className={`flex items-start gap-3 ${
+                        theme ? "text-gray-300" : "text-gray-600"
+                      }`}
                     >
                       <span className="mt-2 w-2 h-2 bg-blue-600 rounded-full"></span>
                       <span>{point}</span>
