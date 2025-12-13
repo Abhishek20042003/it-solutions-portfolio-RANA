@@ -1,11 +1,35 @@
 import { Users, CheckCircle, Zap, ArrowRight } from "lucide-react";
 
 export default function ContactSection() {
+  const handleSubmitForm = (e) => {
+    e.preventDefault();
+    // Handle form submission logic here
+
+    console.log("Form submitted");
+    //form data can be accessed via e.target elements
+    const formData = new FormData(e.target);
+    const { fullName, email, companyName, projectDetails } = {
+      fullName: formData.get("fullName"),
+      email: formData.get("email"),
+      companyName: formData.get("companyName"),
+      projectDetails: formData.get("projectDetails"),
+    };
+
+    //validation can be added here
+
+    if (!fullName || !email || !projectDetails) {
+      alert("Please fill in all required fields.");
+      return;
+    }
+
+    alert("Thank you for reaching out! We will get back to you soon.");
+    e.target.reset();
+  };
   return (
     <section className="bg-blue-50 py-24 px-6">
       <div className="max-w-4xl mx-auto text-center">
         {/* Badge */}
-        <span className="inline-block mb-6 rounded-full bg-blue-100 px-5 py-2 text-sm font-medium text-blue-600">
+        <span className="inline-block mb-6 rounded-full bg-blue-200 px-5 py-2 text-sm font-medium text-blue-600">
           Get In Touch
         </span>
 
@@ -22,52 +46,72 @@ export default function ContactSection() {
 
         {/* Form Card */}
         <div className="bg-white rounded-3xl shadow-xl p-10 text-left">
-          <form className="space-y-8">
+          <form onSubmit={handleSubmitForm} className="space-y-8">
             {/* Full Name */}
             <div>
-              <label className="block mb-2 text-sm font-medium text-gray-900">
+              <label
+                htmlFor="fullName"
+                className="block mb-2 text-sm font-medium text-gray-900"
+              >
                 Full Name <span className="text-red-500">*</span>
               </label>
               <input
+                id="fullName"
+                name="fullName"
                 type="text"
                 placeholder="John Doe"
-                className="w-full rounded-full bg-gray-100 px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full rounded-full bg-gray-200 px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
 
             {/* Email */}
             <div>
-              <label className="block mb-2 text-sm font-medium text-gray-900">
+              <label
+                htmlFor="email"
+                className="block mb-2 text-sm font-medium text-gray-900"
+              >
                 Email Address <span className="text-red-500">*</span>
               </label>
               <input
+                id="email"
+                name="email"
                 type="email"
                 placeholder="john@company.com"
-                className="w-full rounded-full bg-gray-100 px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full rounded-full bg-gray-200 px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
 
             {/* Company Name */}
             <div>
-              <label className="block mb-2 text-sm font-medium text-gray-900">
+              <label
+                htmlFor="companyName"
+                className="block mb-2 text-sm font-medium text-gray-900"
+              >
                 Company Name
               </label>
               <input
+                id="companyName"
+                name="companyName"
                 type="text"
                 placeholder="Your Company"
-                className="w-full rounded-full bg-gray-100 px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full rounded-full bg-gray-200 px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
 
             {/* Project Details */}
             <div>
-              <label className="block mb-2 text-sm font-medium text-gray-900">
+              <label
+                htmlFor="projectDetails"
+                className="block mb-2 text-sm font-medium text-gray-900"
+              >
                 Project Details <span className="text-red-500">*</span>
               </label>
               <textarea
+                id="projectDetails"
+                name="projectDetails"
                 rows="5"
                 placeholder="Tell us about your project..."
-                className="w-full rounded-2xl bg-gray-100 px-6 py-4 resize-none outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full rounded-2xl bg-gray-200 px-6 py-4 resize-none outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
 
