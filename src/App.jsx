@@ -5,7 +5,7 @@ function App() {
   return (
     <div>
       <Navbar />
-      Hello my name is Ayan Ali
+      Hello my name is Raushan
     </div>
   );
 }
