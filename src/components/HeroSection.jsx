@@ -27,7 +27,9 @@ const Hero = () => {
           {/* Buttons */}
           <div className="mt-8 flex items-center gap-4">
             <Button>Get Started</Button>
-            <Button>View Services</Button>
+            <Button color="white" textColor="black">
+              View Services
+            </Button>
           </div>
         </div>
 
@@ -36,7 +38,7 @@ const Hero = () => {
           <img
             src="https://res.cloudinary.com/dqawto0z4/image/upload/v1765621063/hero_j3nmjg.jpg"
             alt="Hero"
-            className="mt-[50px] w-full h-[550px] object-cover rounded-2xl shadow-lg"
+            className="mt-12 w-full h-[550px] object-cover rounded-2xl shadow-lg"
           />
         </div>
       </div>
