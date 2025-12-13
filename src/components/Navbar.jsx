@@ -3,7 +3,7 @@ import Button from "./Button";
 import { Sun, Moon } from "lucide-react";
 
 function Navbar() {
-  const [theme, setTheme] = useState();
+  const [theme, setTheme] = useState("dark");
   return (
     <nav className="fixed top-0 left-0 right-0 bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm shadow-sm z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
