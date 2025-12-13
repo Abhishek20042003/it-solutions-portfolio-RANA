@@ -1,4 +1,3 @@
-
 import {
   FaFacebookF,
   FaTwitter,
@@ -11,18 +10,15 @@ import {
 
 function Footer() {
   return (
-    <footer className="bg-gradient-to-r from-[#0b1220] to-[#0e1a2f] text-gray-300">
+    <footer className="bg-linear-to-r from-[#0b1220] to-[#0e1a2f] text-gray-300">
       <div className="max-w-7xl mx-auto px-6 py-16 grid gap-12 md:grid-cols-4">
-
         {/* Brand Section */}
         <div>
           <div className="flex items-center gap-3 mb-4">
             <div className="bg-blue-600 text-white font-bold px-3 py-2 rounded-lg">
               IT
             </div>
-            <h2 className="text-2xl font-semibold text-white">
-              TechSolutions
-            </h2>
+            <h2 className="text-2xl font-semibold text-white">TechSolutions</h2>
           </div>
 
           <p className="text-gray-400 leading-relaxed mb-6">
@@ -40,9 +36,7 @@ function Footer() {
 
         {/* Quick Links */}
         <div>
-          <h3 className="text-xl font-semibold text-white mb-4">
-            Quick Links
-          </h3>
+          <h3 className="text-xl font-semibold text-white mb-4">Quick Links</h3>
           <ul className="space-y-3">
             <li className="hover:text-white cursor-pointer">Home</li>
             <li className="hover:text-white cursor-pointer">Services</li>
@@ -53,9 +47,7 @@ function Footer() {
 
         {/* Services */}
         <div>
-          <h3 className="text-xl font-semibold text-white mb-4">
-            Services
-          </h3>
+          <h3 className="text-xl font-semibold text-white mb-4">Services</h3>
           <ul className="space-y-3">
             <li>Web Development</li>
             <li>Digital Marketing</li>
@@ -67,15 +59,11 @@ function Footer() {
 
         {/* Contact */}
         <div>
-          <h3 className="text-xl font-semibold text-white mb-4">
-            Contact Us
-          </h3>
+          <h3 className="text-xl font-semibold text-white mb-4">Contact Us</h3>
           <div className="space-y-4">
             <div className="flex items-start gap-3">
               <FaMapMarkerAlt className="text-blue-500 mt-1" />
-              <p>
-                123 Tech Street, Noida Sector-2,uttar Pardesh India
-              </p>
+              <p>123 Tech Street, Noida Sector-2,uttar Pardesh India</p>
             </div>
 
             <div className="flex items-center gap-3">
