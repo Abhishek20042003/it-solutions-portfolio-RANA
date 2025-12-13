@@ -1,7 +1,6 @@
 import React from "react";
-// import chooseImg from "../assets/choose-us.jpg"; // replace with your image
 
-const WhyChooseUs = () => {
+const AdditionBenefits = () => {
   return (
     <section className="bg-white py-20">
       <div className="max-w-7xl mx-auto px-6">
@@ -80,4 +79,4 @@ const WhyChooseUs = () => {
   );
 };
 
-export default WhyChooseUs;
+export default AdditionBenefits;

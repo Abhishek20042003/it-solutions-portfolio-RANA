@@ -19,7 +19,7 @@ const services = [
   },
 ];
 
-const Services = () => {
+const ServiceCard = () => {
   return (
     <section className="bg-white py-24">
       <div className="max-w-7xl mx-auto px-6">
@@ -68,4 +68,4 @@ const Services = () => {
   );
 };
 
-export default Services;
+export default ServiceCard;
