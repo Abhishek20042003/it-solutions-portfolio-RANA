@@ -3,7 +3,7 @@ import Button from "./Button";
 import { Sun, Moon } from "lucide-react";
 
 function Navbar() {
-  const [theme, setTheme] = useState("dark");
+  const [theme, setTheme] = useState();
   return (
     <nav className="fixed top-0 left-0 right-0 bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm shadow-sm z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -11,7 +11,7 @@ function Navbar() {
           {/* LOGO */}
           <div className="flex items-center">
             <div className="w-10 h-10 bg-linear-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">FV</span>
+              <span className="text-white font-bold text-xl">QV</span>
             </div>
             <span className="ml-3 font-bold text-xl text-gray-900 dark:text-white">
               TechSolutions
