@@ -1,9 +1,8 @@
 import React from "react";
-// import heroImg from "../assets/hero.jpg"; // replace with your image path
 import { ArrowRight } from "lucide-react";
 import Button from "./Button";
 
-const Hero = () => {
+const HeroSection = () => {
   return (
     <section className="bg-gray-50">
       <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -46,4 +45,4 @@ const Hero = () => {
   );
 };
 
-export default Hero;
+export default HeroSection;
