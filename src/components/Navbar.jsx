@@ -1,11 +1,8 @@
-import { Menu, X, Sun, Moon } from "lucide-react";
 import { useState } from "react";
-import { useTheme } from "next-themes";
-import { Button } from "./ui/button";
 
-export function Navbar() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { theme, setTheme } = useTheme();
+export default function Navbar() {
+  // const [isMenuOpen, setIsMenuOpen] = useState(false);
+  // const { theme, setTheme } = useTheme();
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
