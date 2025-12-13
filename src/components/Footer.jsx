@@ -53,7 +53,6 @@ function Footer() {
             <li>Digital Marketing</li>
             <li>Debugging & Maintenance</li>
             <li>E-commerce Solutions</li>
-            <li>Mobile App Development</li>
           </ul>
         </div>
 
@@ -63,7 +62,7 @@ function Footer() {
           <div className="space-y-4">
             <div className="flex items-start gap-3">
               <FaMapMarkerAlt className="text-blue-500 mt-1" />
-              <p>123 Tech Street, Noida Sector-2,uttar Pardesh India</p>
+              <p>123 Tech Street, Noida Sector-2 , U.P , India</p>
             </div>
 
             <div className="flex items-center gap-3">
