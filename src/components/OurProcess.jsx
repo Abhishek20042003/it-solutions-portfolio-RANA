@@ -25,14 +25,20 @@ const steps = [
   },
 ];
 
-export default function OurProcess() {
+export default function OurProcess({ theme }) {
   return (
-    <section className="bg-white py-20 px-6">
+    <section className={`${theme ? "bg-[#030712]" : "bg-white"} py-20 px-6`}>
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-900">Our Process</h2>
-          <p className="mt-4 text-gray-600">
+          <h2
+            className={`text-4xl font-bold ${
+              theme ? "text-white" : "text-gray-900"
+            }`}
+          >
+            Our Process
+          </h2>
+          <p className={`mt-4 ${theme ? "text-gray-400" : "text-gray-600"}`}>
             We follow a proven methodology to ensure successful project delivery
             every time.
           </p>
@@ -51,12 +57,20 @@ export default function OurProcess() {
               </div>
 
               {/* Title */}
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              <h3
+                className={`text-xl font-semibold ${
+                  theme ? "text-white" : "text-gray-900"
+                } mb-3`}
+              >
                 {step.title}
               </h3>
 
               {/* Description */}
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p
+                className={`text-gray-600 text-sm leading-relaxed ${
+                  theme ? "text-gray-900" : "text-gray-600"
+                }`}
+              >
                 {step.description}
               </p>
             </div>

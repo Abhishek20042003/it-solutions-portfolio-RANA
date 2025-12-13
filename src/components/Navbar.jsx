@@ -2,10 +2,13 @@ import React, { useState } from "react";
 import Button from "./Button";
 import { Sun, Moon } from "lucide-react";
 
-function Navbar() {
-  const [theme, setTheme] = useState();
+function Navbar({ theme, setTheme }) {
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm shadow-sm z-50">
+    <nav
+      className={`fixed top-0 left-0 right-0 ${
+        theme ? "bg-gray-900/95" : "bg-white/95"
+      }  backdrop-blur-sm shadow-sm z-50 `}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* LOGO */}
@@ -13,28 +16,48 @@ function Navbar() {
             <div className="w-10 h-10 bg-linear-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
               <span className="text-white font-bold text-xl">QV</span>
             </div>
-            <span className="ml-3 font-bold text-xl text-gray-900 dark:text-white">
+            <span
+              className={`ml-3 font-bold text-xl ${
+                theme ? "text-gray-100" : "text-black"
+              }`}
+            >
               TechSolutions
             </span>
           </div>
           {/* Desktop Navigation */}
 
           <div className="hidden md:flex items-center space-x-8">
-            <button className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+            <button
+              className={`${
+                theme ? "text-gray-100" : "text-gray-800"
+              } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
+            >
               Home
             </button>
-            <button className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+            <button
+              className={`${
+                theme ? "text-gray-100" : "text-gray-800"
+              } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
+            >
               Services
             </button>
-            <button className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+            <button
+              className={`${
+                theme ? "text-gray-100" : "text-gray-800"
+              } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
+            >
               Solutions
             </button>
-            <button className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+            <button
+              className={`${
+                theme ? "text-gray-100" : "text-gray-800"
+              } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
+            >
               About
             </button>
             {/* Theme Toggle  */}
             <Button aria-label="Toggle theme" btnClick={setTheme}>
-              {theme === "dark" ? (
+              {theme === false ? (
                 <Sun className="h-5 w-5 text-gray-700 dark:text-gray-300" />
               ) : (
                 <Moon className="h-5 w-5 text-gray-700 dark:text-gray-300" />

@@ -19,9 +19,9 @@ const services = [
   },
 ];
 
-const ServiceCard = () => {
+const ServiceCard = ({ theme }) => {
   return (
-    <section className="bg-white py-10">
+    <section className={`${theme ? "bg-[#030712]" : "bg-white"} py-10`}>
       <div className="max-w-7xl mx-auto px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto">
@@ -29,11 +29,19 @@ const ServiceCard = () => {
             Our Services
           </span>
 
-          <h2 className="mt-6 text-3xl md:text-4xl font-bold text-gray-900">
+          <h2
+            className={`mt-6 text-3xl md:text-4xl font-bold ${
+              theme ? "text-gray-100" : "text-gray-900"
+            }`}
+          >
             Comprehensive IT Services
           </h2>
 
-          <p className="mt-4 text-gray-600 text-lg">
+          <p
+            className={`mt-4 ${
+              theme ? "text-gray-400" : "text-gray-600"
+            } text-lg`}
+          >
             From development to maintenance, we provide end-to-end solutions
             tailored to your business needs.
           </p>
@@ -44,7 +52,9 @@ const ServiceCard = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="group bg-white border border-gray-200 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+              className={`group ${
+                theme ? "bg-[#0b1220]" : "bg-white"
+              } p-8 rounded-2xl shadow-lg hover:shadow-2xl transition`}
             >
               {/* Icon */}
               <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition group-hover:bg-blue-600 group-hover:text-white">
@@ -52,12 +62,20 @@ const ServiceCard = () => {
               </div>
 
               {/* Title */}
-              <h3 className="mt-6 text-xl font-semibold text-gray-900">
+              <h3
+                className={`mt-6 text-xl font-semibold ${
+                  theme ? "text-gray-100" : "text-gray-900"
+                }`}
+              >
                 {service.title}
               </h3>
 
               {/* Description */}
-              <p className="mt-3 text-gray-600 leading-relaxed">
+              <p
+                className={`mt-3 ${
+                  theme ? "text-gray-400" : "text-gray-600"
+                } leading-relaxed`}
+              >
                 {service.desc}
               </p>
             </div>

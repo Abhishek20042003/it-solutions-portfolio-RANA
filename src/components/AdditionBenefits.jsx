@@ -1,17 +1,29 @@
 import React from "react";
 
-const AdditionBenefits = () => {
+const AdditionBenefits = ({ theme }) => {
   return (
-    <section className="bg-white py-10">
+    <section className={`${theme ? "bg-[#030712]" : "bg-white"} py-10`}>
       <div className="max-w-7xl mx-auto px-6">
-        <div className="bg-blue-50 rounded-3xl p-10 lg:p-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div
+          className={`${
+            theme ? "bg-gray-500" : "bg-blue-50"
+          } rounded-3xl p-10 lg:p-16 grid gap-10 lg:grid-cols-2 items-center`}
+        >
           {/* Left Content */}
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
+            <h2
+              className={`text-3xl md:text-4xl font-bold ${
+                theme ? "text-white" : "text-gray-900"
+              }`}
+            >
               Why Choose Our Services?
             </h2>
 
-            <p className="mt-4 text-gray-600 max-w-lg">
+            <p
+              className={`mt-4 ${
+                theme ? "text-gray-300" : "text-gray-600"
+              } max-w-lg`}
+            >
               We combine technical excellence with business understanding to
               deliver solutions that truly make a difference.
             </p>
@@ -27,7 +39,11 @@ const AdditionBenefits = () => {
                   <h4 className="font-semibold text-gray-900">
                     Experienced Team
                   </h4>
-                  <p className="text-gray-600 text-sm mt-1">
+                  <p
+                    className={` text-sm mt-1 ${
+                      theme ? "text-gray-300" : "text-gray-600"
+                    }`}
+                  >
                     Expert developers with 10+ years average experience
                   </p>
                 </div>
@@ -42,7 +58,11 @@ const AdditionBenefits = () => {
                   <h4 className="font-semibold text-gray-900">
                     Agile Methodology
                   </h4>
-                  <p className="text-gray-600 text-sm mt-1">
+                  <p
+                    className={` text-sm mt-1 ${
+                      theme ? "text-gray-300" : "text-gray-600"
+                    }`}
+                  >
                     Fast iterations and continuous delivery
                   </p>
                 </div>
@@ -57,7 +77,11 @@ const AdditionBenefits = () => {
                   <h4 className="font-semibold text-gray-900">
                     Cost-Effective
                   </h4>
-                  <p className="text-gray-600 text-sm mt-1">
+                  <p
+                    className={`text-sm mt-1 ${
+                      theme ? "text-gray-300" : "text-gray-600"
+                    }`}
+                  >
                     Transparent pricing with no hidden costs
                   </p>
                 </div>

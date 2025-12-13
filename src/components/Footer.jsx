@@ -8,9 +8,15 @@ import {
   FaEnvelope,
 } from "react-icons/fa";
 
-function Footer() {
+function Footer({ theme }) {
   return (
-    <footer className="bg-linear-to-r from-[#0b1220] to-[#0e1a2f] text-gray-300">
+    <footer
+      className={`${
+        theme
+          ? "bg-linear-to-r from-[#030712] to-[#0e1a2f]"
+          : "bg-linear-to-r from-[#030712] to-[#0e1a2f]"
+      } text-gray-300`}
+    >
       <div className="max-w-7xl mx-auto px-6 py-16 grid gap-12 md:grid-cols-4">
         {/* Brand Section */}
         <div>
