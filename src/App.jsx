@@ -1,24 +1,19 @@
 import React from "react";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
-import Services from "./components/ServiceCard";
-import WhyChooseUs from "./components/AdditionBenefits";
+import AdditionBenefits from "./components/AdditionBenefits";
 import ServiceCard from "./components/ServiceCard";
-import Footer from "./components/Footer"
-
+import SolutionCard from "./components/SolutionCard";
 
 function App() {
   return (
     <div>
       <Navbar />
       <HeroSection />
-      <Services/>
-      <WhyChooseUs/>
       <ServiceCard />
+      <SolutionCard />
       <AdditionBenefits />
-       <Footer/>
     </div>
   );
 }
-
 export default App;
