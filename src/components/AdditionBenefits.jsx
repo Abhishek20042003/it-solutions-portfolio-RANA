@@ -70,7 +70,7 @@ const AdditionBenefits = () => {
             <img
               src="https://res.cloudinary.com/dqawto0z4/image/upload/v1765622656/codeimage_gmc7l1.jpg "
               alt="Why choose us"
-              className="w-full h-[320px] object-cover rounded-2xl shadow-lg"
+              className="w-full h-80 object-cover rounded-2xl shadow-lg"
             />
           </div>
         </div>
