@@ -21,7 +21,7 @@ const services = [
 
 const ServiceCard = () => {
   return (
-    <section className="bg-white py-24">
+    <section className="bg-white py-10">
       <div className="max-w-7xl mx-auto px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto">

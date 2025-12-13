@@ -39,8 +39,27 @@ const services = [
 
 const SolutionCard = () => {
   return (
-    <section className="bg-white py-24">
+    <section className="bg-white py-10">
       <div className="max-w-7xl mx-auto px-6">
+        <section className="bg-white py-20 px-6">
+          <div className="max-w-4xl mx-auto text-center">
+            {/* Badge */}
+            <span className="inline-block mb-6 rounded-full bg-blue-100 px-5 py-2 text-sm font-medium text-blue-600">
+              Platform Solutions
+            </span>
+
+            {/* Heading */}
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+              Custom Platform Development
+            </h1>
+
+            {/* Description */}
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              We build powerful, scalable platforms tailored to your industry
+              and business model.
+            </p>
+          </div>
+        </section>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((item, index) => (
             <div
