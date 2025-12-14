@@ -15,14 +15,14 @@ function Navbar({ theme, setTheme }) {
           {/* LOGO */}
           <div className="flex items-center">
             <div className="w-10 h-10 bg-linear-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">QV</span>
+              <span className="text-white font-bold text-xl">DL</span>
             </div>
             <span
               className={`ml-3 font-bold text-xl ${
                 theme ? "text-gray-100" : "text-black"
               }`}
             >
-              TechSolutions
+              DhiLabs Solutions
             </span>
           </div>
           {/* Desktop Navigation */}
@@ -65,7 +65,7 @@ function Navbar({ theme, setTheme }) {
             </button>
 
             {/* Theme Toggle  */}
-            <Button aria-label="Toggle theme" btnClick={setTheme}>
+            <Button aria-label="Toggle theme" addTheme={setTheme}>
               {theme === false ? (
                 <Sun className="h-5 w-5 text-gray-700 dark:text-gray-300" />
               ) : (
