@@ -1,8 +1,18 @@
-import React, { useState } from "react";
+import React from "react";
 import Button from "./Button";
 import { Sun, Moon } from "lucide-react";
 
 function Navbar({ theme, setTheme }) {
+  const navigateToSection = (id) => {
+    // Change endpoint (hash) without reload
+    window.history.pushState({}, "", `#${id}`);
+
+    // Scroll to section
+    document.getElementById(id)?.scrollIntoView({
+      behavior: "smooth",
+    });
+  };
+
   return (
     <nav
       className={`fixed top-0 left-0 right-0 ${
@@ -28,6 +38,7 @@ function Navbar({ theme, setTheme }) {
 
           <div className="hidden md:flex items-center space-x-8">
             <button
+              onClick={() => navigateToSection("hero")}
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
@@ -36,6 +47,7 @@ function Navbar({ theme, setTheme }) {
             </button>
 
             <button
+              onClick={() => navigateToSection("services")}
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
@@ -44,6 +56,7 @@ function Navbar({ theme, setTheme }) {
             </button>
 
             <button
+              onClick={() => navigateToSection("solutions")}
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
@@ -52,6 +65,7 @@ function Navbar({ theme, setTheme }) {
             </button>
 
             <button
+              onClick={() => navigateToSection("about")}
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
@@ -67,9 +81,7 @@ function Navbar({ theme, setTheme }) {
                 <Moon className="h-5 w-5 text-gray-700 dark:text-gray-300" />
               )}
             </Button>
-            <a href="#contact">
-              <Button>Get a Quote</Button>
-            </a>
+            <Button>Get a Quote</Button>
           </div>
         </div>
       </div>
