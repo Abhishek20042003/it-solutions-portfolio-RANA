@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import ServiceCard from "./components/ServiceCard";
@@ -10,6 +10,17 @@ import OurProcess from "./components/OurProcess";
 import ContactSection from "./components/ContactSection";
 function App() {
   const [theme, setTheme] = useState(false);
+
+  useEffect(() => {
+    const hash = window.location.hash.replace("#", "");
+    if (hash) {
+      setTimeout(() => {
+        document.getElementById(hash)?.scrollIntoView({
+          behavior: "smooth",
+        });
+      }, 100);
+    }
+  }, []);
 
   return (
     <div>
