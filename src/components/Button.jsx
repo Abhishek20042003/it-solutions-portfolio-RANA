@@ -2,7 +2,7 @@ import React from "react";
 
 function Button({ btnClick, children }) {
   const handleClick = () => {
-    btnClick((prev) => (prev === "dark" ? "" : "dark"));
+    btnClick((prev) => (prev === false ? true : false));
   };
   return (
     <div>

@@ -1,23 +1,39 @@
 import React from "react";
-import { ArrowRight } from "lucide-react";
+import { Zap } from "lucide-react";
 import Button from "./Button";
 
-const HeroSection = () => {
+const HeroSection = ({ theme }) => {
   return (
-    <section className="bg-gray-50">
+    <section className={`${theme ? "bg-[#070E1B]" : "bg-gray-50"} mt-6`}>
       <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
+
         <div>
+          <div className="inline-flex items-center gap-2 rounded-full bg-blue-100 px-5 py-2 text-blue-600">
+            <Zap size={16} />
+            <span className="text-sm font-medium">Innovative IT Solutions</span>
+          </div>
           {/* Heading */}
-          <h1 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+          <h1
+            className={`mt-6 text-4xl md:text-5xl lg:text-6xl font-bold ${
+              theme ? "text-gray-100" : "text-gray-900"
+            } leading-tight`}
+          >
             Transform Your <br />
             Business with <br />
-            <span className="text-gray-900">Cutting-Edge</span> <br />
+            <span className={theme ? "text-gray-100" : "text-gray-900"}>
+              Cutting-Edge
+            </span>{" "}
+            <br />
             Technology
           </h1>
 
           {/* Description */}
-          <p className="mt-6 text-gray-600 max-w-xl text-lg">
+          <p
+            className={`mt-6  max-w-xl text-lg ${
+              theme ? "text-gray-500" : "text-gray-600"
+            }`}
+          >
             We deliver world-class IT services and custom software solutions
             that drive growth, efficiency, and innovation for businesses of all
             sizes.
@@ -25,10 +41,14 @@ const HeroSection = () => {
 
           {/* Buttons */}
           <div className="mt-8 flex items-center gap-4">
-            <Button>Get Started</Button>
-            <Button color="white" textColor="black">
+            <Button>Get Started </Button>
+            <button
+              className={`px-5 py-2 ${theme ? "text-gray-200" : "text-gray-800"}
+              ${theme ? "bg-gray-600" : "bg-gray-100"}
+               rounded-md hover:bg-blue-600`}
+            >
               View Services
-            </Button>
+            </button>
           </div>
         </div>
 
@@ -37,7 +57,7 @@ const HeroSection = () => {
           <img
             src="https://res.cloudinary.com/dqawto0z4/image/upload/v1765621063/hero_j3nmjg.jpg"
             alt="Hero"
-            className="mt-12 w-full h-[550px] object-cover rounded-2xl shadow-lg"
+            className="mt-12 w-full h-137.5 object-cover rounded-2xl shadow-lg"
           />
         </div>
       </div>
