@@ -45,7 +45,7 @@ const HeroSection = ({ theme }) => {
 
           {/* Buttons */}
           <div className="mt-8 flex items-center gap-4">
-            <Button naviagate={navigateToSection}>Get Started</Button>
+            <Button navigate={navigateToSection}>Get Started</Button>
 
             <button
               onClick={() => navigateToSection("services")}
