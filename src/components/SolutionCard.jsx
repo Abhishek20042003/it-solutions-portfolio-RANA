@@ -39,7 +39,7 @@ const services = [
 
 const SolutionCard = ({ theme }) => {
   return (
-    <section className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-10`}>
+    <section id="solutions" className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-10`}>
       <div className="max-w-7xl mx-auto px-6">
         <section
           className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-20 px-6`}

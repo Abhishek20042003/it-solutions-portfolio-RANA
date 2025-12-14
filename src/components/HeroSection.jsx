@@ -4,7 +4,7 @@ import Button from "./Button";
 
 const HeroSection = ({ theme }) => {
   return (
-    <section className={`${theme ? "bg-[#070E1B]" : "bg-gray-50"} mt-6`}>
+    <section id="hero" className={`${theme ? "bg-[#070E1B]" : "bg-gray-50"} mt-6`}>
       <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
 
@@ -41,14 +41,16 @@ const HeroSection = ({ theme }) => {
 
           {/* Buttons */}
           <div className="mt-8 flex items-center gap-4">
-            <Button>Get Started </Button>
-            <button
+            <a href="#contact"><Button>Get Started</Button></a>
+
+            <a href="#services"><button
               className={`px-5 py-2 ${theme ? "text-gray-200" : "text-gray-800"}
               ${theme ? "bg-gray-600" : "bg-gray-100"}
                rounded-md hover:bg-blue-600`}
             >
               View Services
-            </button>
+            </button></a>
+            
           </div>
         </div>
 
