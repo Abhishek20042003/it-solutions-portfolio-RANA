@@ -10,10 +10,7 @@ export default function ContactSection({ theme }) {
   });
   const handleSubmitForm = (e) => {
     e.preventDefault();
-    // Handle form submission logic here
 
-    console.log("Form submitted");
-    //form data can be accessed via e.target elements
     const formData = new FormData(e.target);
     const { fullName, email, companyName, projectDetails } = {
       fullName: formData.get("fullName"),
@@ -34,7 +31,10 @@ export default function ContactSection({ theme }) {
     e.target.reset();
   };
   return (
-    <section id="contact" className={`${theme ? "bg-[#172030]" : "bg-blue-50"} py-24 px-6`}>
+    <section
+      id="contact"
+      className={`${theme ? "bg-[#172030]" : "bg-blue-50"} py-24 px-6`}
+    >
       <div className="max-w-4xl mx-auto text-center">
         {/* Badge */}
         <span className="inline-block mb-6 rounded-full bg-blue-200 px-5 py-2 text-sm font-medium text-blue-600">

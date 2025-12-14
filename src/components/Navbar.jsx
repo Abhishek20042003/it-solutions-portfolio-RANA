@@ -1,18 +1,9 @@
 import React from "react";
 import Button from "./Button";
 import { Sun, Moon } from "lucide-react";
+import { navigateToSection } from "../assets/data";
 
 function Navbar({ theme, setTheme }) {
-  const navigateToSection = (id) => {
-    // Change endpoint (hash) without reload
-    window.history.pushState({}, "", `#${id}`);
-
-    // Scroll to section
-    document.getElementById(id)?.scrollIntoView({
-      behavior: "smooth",
-    });
-  };
-
   return (
     <nav
       className={`fixed top-0 left-0 right-0 ${
@@ -81,7 +72,7 @@ function Navbar({ theme, setTheme }) {
                 <Moon className="h-5 w-5 text-gray-700 dark:text-gray-300" />
               )}
             </Button>
-            <Button>Get a Quote</Button>
+            <Button naviagate={navigateToSection}>Get a Quote</Button>
           </div>
         </div>
       </div>

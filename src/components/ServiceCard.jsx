@@ -18,10 +18,12 @@ const services = [
     desc: "SEO, social media marketing, content strategy, and analytics to boost your online presence and drive conversions.",
   },
 ];
-
 const ServiceCard = ({ theme }) => {
   return (
-    <section id="services" className={`${theme ? "bg-[#030712]" : "bg-white"} py-10`}>
+    <section
+      id="services"
+      className={`${theme ? "bg-[#030712]" : "bg-white"} py-10 md:py-20`}
+    >
       <div className="max-w-7xl mx-auto px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto">
