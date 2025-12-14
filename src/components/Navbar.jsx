@@ -65,7 +65,7 @@ function Navbar({ theme, setTheme }) {
             </button>
 
             <button
-              onClick={() => navigateToSection("about")}
+              onClick={() => navigateToSection("aboutUs")}
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
