@@ -15,7 +15,7 @@ function Navbar({ theme, setTheme }) {
           {/* LOGO */}
           <div className="flex items-center">
             <div className="w-10 h-10 bg-linear-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">DL</span>
+              <span className="text-white font-bold text-xl">DLS</span>
             </div>
             <span
               className={`ml-3 font-bold text-xl ${
