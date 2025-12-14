@@ -22,9 +22,9 @@ function Footer({ theme }) {
         <div>
           <div className="flex items-center gap-3 mb-4">
             <div className="bg-blue-600 text-white font-bold px-3 py-2 rounded-lg">
-              IT
+              DLS
             </div>
-            <h2 className="text-2xl font-semibold text-white">TechSolutions</h2>
+            <h2 className="text-2xl font-semibold text-white">Dhilabs Solutions </h2>
           </div>
 
           <p className="text-gray-400 leading-relaxed mb-6">
@@ -56,9 +56,9 @@ function Footer({ theme }) {
           <h3 className="text-xl font-semibold text-white mb-4">Services</h3>
           <ul className="space-y-3">
             <li>Web Development</li>
-            <li>Digital Marketing</li>
-            <li>Debugging & Maintenance</li>
             <li>E-commerce Solutions</li>
+            <li>Debugging & Maintenance</li>
+            <li>Digital Marketing</li>
           </ul>
         </div>
 
@@ -78,7 +78,7 @@ function Footer({ theme }) {
 
             <div className="flex items-center gap-3">
               <FaEnvelope className="text-blue-500" />
-              <p>QuadVision@techsolutions.com</p>
+              <p>dhilabs@solutions.com</p>
             </div>
           </div>
         </div>
@@ -86,7 +86,7 @@ function Footer({ theme }) {
 
       {/* Bottom Bar */}
       <div className="border-t border-gray-700 text-center py-6 text-gray-400">
-        © 2025 TechSolutions. All rights reserved.
+        © 2025 Dhilabs Solutions. All rights reserved.
       </div>
     </footer>
   );
