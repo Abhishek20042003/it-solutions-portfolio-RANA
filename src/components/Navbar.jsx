@@ -27,38 +27,38 @@ function Navbar({ theme, setTheme }) {
           {/* Desktop Navigation */}
 
           <div className="hidden md:flex items-center space-x-8">
-            <a href="#hero"><button
+            <button
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
             >
               Home
-            </button></a>
-            
-            <a href="#services"> <button
+            </button>
+
+            <button
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
             >
               Services
-            </button></a>
+            </button>
 
-            <a href="#solutions"><button
+            <button
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
             >
               Solutions
-            </button></a>
-            
-            <a href="#aboutUs"><button
+            </button>
+
+            <button
               className={`${
                 theme ? "text-gray-100" : "text-gray-800"
               } hover:text-blue-600 dark:hover:text-blue-400 transition-colors`}
             >
               About
-            </button></a>
-            
+            </button>
+
             {/* Theme Toggle  */}
             <Button aria-label="Toggle theme" btnClick={setTheme}>
               {theme === false ? (
@@ -67,8 +67,9 @@ function Navbar({ theme, setTheme }) {
                 <Moon className="h-5 w-5 text-gray-700 dark:text-gray-300" />
               )}
             </Button>
-            <a href="#contact"><Button>Get a Quote</Button></a>
-            
+            <a href="#contact">
+              <Button>Get a Quote</Button>
+            </a>
           </div>
         </div>
       </div>
