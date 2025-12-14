@@ -1,8 +1,12 @@
 import React from "react";
 
-function Button({ btnClick, children }) {
+function Button({ btnClick, children, naviagate }) {
   const handleClick = () => {
-    btnClick((prev) => (prev === false ? true : false));
+    if (naviagate) {
+      naviagate("contact");
+      return;
+    }
+    if (btnClick) btnClick((prev) => (prev === false ? true : false));
   };
   return (
     <div>

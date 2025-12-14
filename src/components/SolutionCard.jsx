@@ -1,45 +1,12 @@
 import React from "react";
 import { ArrowRight } from "lucide-react";
-
-const services = [
-  {
-    title: "E-commerce Websites",
-    desc: "Full-featured online stores with payment integration, inventory management, and analytics.",
-    img: "https://res.cloudinary.com/dqawto0z4/image/upload/v1765625205/ecommerce_x1lxv3.png",
-    points: [
-      "Secure payment gateways",
-      "Inventory management system",
-      "Customer analytics dashboard",
-      "Mobile-responsive design",
-    ],
-  },
-  {
-    title: "Food Delivery Platforms",
-    desc: "End-to-end solutions for restaurants and delivery services with real-time tracking.",
-    img: "https://res.cloudinary.com/dqawto0z4/image/upload/v1765625095/food_r0hxbt.jpg",
-    points: [
-      "Real-time order tracking",
-      "Multi-restaurant support",
-      "Driver management system",
-      "Customer loyalty programs",
-    ],
-  },
-  {
-    title: "Business Management Systems",
-    desc: "Admin dashboards, CRM, and ERP systems to streamline your operations.",
-    img: "https://res.cloudinary.com/dqawto0z4/image/upload/v1765625132/bussiness_wprupt.jpg",
-    points: [
-      "Custom CRM solutions",
-      "ERP integration",
-      "Advanced reporting & analytics",
-      "Role-based access control",
-    ],
-  },
-];
-
+import { solutions } from "../assets/data";
 const SolutionCard = ({ theme }) => {
   return (
-    <section id="solutions" className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-10`}>
+    <section
+      id="solutions"
+      className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-10`}
+    >
       <div className="max-w-7xl mx-auto px-6">
         <section
           className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-20 px-6`}
@@ -71,7 +38,7 @@ const SolutionCard = ({ theme }) => {
           </div>
         </section>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {services.map((item, index) => (
+          {solutions.map((item, index) => (
             <div
               key={index}
               className={`group ${
