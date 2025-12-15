@@ -4,10 +4,10 @@ import emailjs from "emailjs-com";
 export const sendEmail = async (formElement) => {
   try {
     await emailjs.sendForm(
-      "service_ewebhfo", // EmailJS service ID
-      "template_pgr10hd", // EmailJS template ID
+      import.meta.env.VITE_EMAIL_SERVICE_ID, // EmailJS service ID
+      import.meta.env.VITE_EMAIL_TEMPLATE_ID, // EmailJS template ID
       formElement, // form reference
-      "5hIR8R5QLqSjb-mdj" // EmailJS public key
+      import.meta.env.VITE_EMAIL_PUBLIC_KEY // EmailJS public key
     );
 
     alert("Email sent successfully ✅");
