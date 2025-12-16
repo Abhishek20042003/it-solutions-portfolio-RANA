@@ -78,7 +78,7 @@ function Navbar({ theme, setTheme }) {
               )}
             </Button>
 
-            <Button naviagate={navigateToSection}>Get a Quote</Button>
+            <Button navigate={navigateToSection}>Get a Quote</Button>
           </div>
 
           {/* Mobile Hamburger */}
