@@ -10,16 +10,10 @@ import {
 import { navigateToSection } from "../assets/data";
 function Footer({ theme }) {
   return (
-    <footer
-      className={`${
-        theme
-          ? "bg-linear-to-r from-[#030712] to-[#0e1a2f]"
-          : "bg-linear-to-r from-[#030712] to-[#0e1a2f]"
-      } text-gray-300`}
-    >
-      <div className="max-w-7xl mx-auto px-6 py-16 grid gap-12 md:grid-cols-4">
+    <footer className="bg-linear-to-r from-[#030712] to-[#0e1a2f] text-gray-300">
+      <div className="max-w-7xl mx-auto px-6 py-16 grid gap-12 md:grid-cols-5">
         {/* Brand Section */}
-        <div>
+        <div className="md:col-span-1">
           <div className="flex items-center gap-3 mb-4">
             <div className="bg-blue-600 text-white font-bold px-3 py-2 rounded-lg">
               DLS
@@ -28,7 +22,7 @@ function Footer({ theme }) {
               Dhilabs Solutions{" "}
             </h2>
           </div>
-
+          
           <p className="text-gray-400 leading-relaxed mb-6">
             Transforming businesses through innovative IT solutions and
             cutting-edge technology.
@@ -91,6 +85,28 @@ function Footer({ theme }) {
             <li>E-commerce Solutions</li>
             <li>Debugging & Maintenance</li>
             <li>Digital Marketing</li>
+            <li>UI/UX Design</li>
+            <li>IT Consulting & Support</li>
+            <li>Data Analysis & Visualization</li>
+          </ul>
+        </div>
+
+        {/* Founders */}
+        <div>
+          <h3 className="text-xl font-semibold text-white mb-4">Founders</h3>
+          <ul className="space-y-3 text-gray-400">
+            <li className="hover:text-white transition cursor-default">
+              Raushan Kumar
+            </li>
+            <li className="hover:text-white transition cursor-default">
+              Abhishek Pandey
+            </li>
+            <li className="hover:text-white transition cursor-default">
+              Neeraj Shukla
+            </li>
+            <li className="hover:text-white transition cursor-default">
+              Ayan Ali
+            </li>
           </ul>
         </div>
 
@@ -100,7 +116,7 @@ function Footer({ theme }) {
           <div className="space-y-4">
             <div className="flex items-start gap-3">
               <FaMapMarkerAlt className="text-blue-500 mt-1" />
-              <p>123 Tech Street, Noida Sector-2 , U.P , India</p>
+              <p>123 Tech Street, Noida Sector-2, U.P, India</p>
             </div>
 
             <div className="flex items-center gap-3">
