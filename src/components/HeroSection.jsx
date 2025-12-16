@@ -15,7 +15,9 @@ const HeroSection = ({ theme }) => {
         <div>
           <div className="inline-flex items-center gap-2 rounded-full bg-blue-100 px-5 py-2 text-blue-600">
             <Zap size={16} />
-            <span className="text-sm font-medium">Innovative IT Solutions</span>
+            <span className="text-sm font-medium">
+              Innovative Dhilabs Solutions
+            </span>
           </div>
           {/* Heading */}
           <h1

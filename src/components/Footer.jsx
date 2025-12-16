@@ -7,7 +7,7 @@ import {
   FaPhoneAlt,
   FaEnvelope,
 } from "react-icons/fa";
-
+import { navigateToSection } from "../assets/data";
 function Footer({ theme }) {
   return (
     <footer
@@ -24,7 +24,9 @@ function Footer({ theme }) {
             <div className="bg-blue-600 text-white font-bold px-3 py-2 rounded-lg">
               DLS
             </div>
-            <h2 className="text-2xl font-semibold text-white">Dhilabs Solutions </h2>
+            <h2 className="text-2xl font-semibold text-white">
+              Dhilabs Solutions{" "}
+            </h2>
           </div>
 
           <p className="text-gray-400 leading-relaxed mb-6">
@@ -35,8 +37,18 @@ function Footer({ theme }) {
           <div className="flex gap-4 text-lg">
             <FaFacebookF className="hover:text-white cursor-pointer" />
             <FaTwitter className="hover:text-white cursor-pointer" />
-            <FaLinkedinIn className="hover:text-white cursor-pointer" />
-            <FaInstagram className="hover:text-white cursor-pointer" />
+            <a
+              href="https://www.linkedin.com/in/dhilabs-solutions-ab4276394/"
+              target="_blank"
+            >
+              <FaLinkedinIn className="hover:text-white cursor-pointer" />
+            </a>
+            <a
+              href="https://www.instagram.com/dhilabs_solutions/?igsh=MWNlMGk2empseGRlZA%3D%3D#"
+              target="_blank"
+            >
+              <FaInstagram className="hover:text-white cursor-pointer" />
+            </a>
           </div>
         </div>
 
@@ -44,10 +56,30 @@ function Footer({ theme }) {
         <div>
           <h3 className="text-xl font-semibold text-white mb-4">Quick Links</h3>
           <ul className="space-y-3">
-            <li className="hover:text-white cursor-pointer">Home</li>
-            <li className="hover:text-white cursor-pointer">Services</li>
-            <li className="hover:text-white cursor-pointer">Solutions</li>
-            <li className="hover:text-white cursor-pointer">About Us</li>
+            <li
+              className="hover:text-white cursor-pointer"
+              onClick={() => navigateToSection("hero")}
+            >
+              Home
+            </li>
+            <li
+              className="hover:text-white cursor-pointer"
+              onClick={() => navigateToSection("services")}
+            >
+              Services
+            </li>
+            <li
+              className="hover:text-white cursor-pointer"
+              onClick={() => navigateToSection("solutions")}
+            >
+              Solutions
+            </li>
+            <li
+              className="hover:text-white cursor-pointer"
+              onClick={() => navigateToSection("aboutUs")}
+            >
+              About Us
+            </li>
           </ul>
         </div>
 
@@ -73,12 +105,12 @@ function Footer({ theme }) {
 
             <div className="flex items-center gap-3">
               <FaPhoneAlt className="text-blue-500" />
-              <p>+91 8887005751</p>
+              <p>+91 6205013565</p>
             </div>
 
             <div className="flex items-center gap-3">
               <FaEnvelope className="text-blue-500" />
-              <p>dhilabs@solutions.com</p>
+              <p>dhilabs82@gmail.com</p>
             </div>
           </div>
         </div>
