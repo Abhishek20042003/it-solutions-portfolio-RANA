@@ -26,7 +26,7 @@ function Footer({ theme }) {
             </div>
             <h2 className="text-2xl font-semibold text-white">Dhilabs Solutions </h2>
           </div>
-
+          
           <p className="text-gray-400 leading-relaxed mb-6">
             Transforming businesses through innovative IT solutions and
             cutting-edge technology.
