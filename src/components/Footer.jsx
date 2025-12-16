@@ -24,13 +24,13 @@ function Footer({ theme }) {
           </div>
 
           <p className="text-gray-400 leading-relaxed mb-6">
-            Transforming businesses through innovative IT solutions and
+            Transforming businesses through innovative Dhilabs Solutions and
             cutting-edge technology.
           </p>
 
           <div className="flex gap-4 text-lg">
-            <FaFacebookF className="hover:text-white cursor-pointer" />
-            <FaTwitter className="hover:text-white cursor-pointer" />
+            {/* <FaFacebookF className="hover:text-white cursor-pointer" /> */}
+            {/* <FaTwitter className="hover:text-white cursor-pointer" /> */}
             <a
               href="https://www.linkedin.com/in/dhilabs-solutions-ab4276394/"
               target="_blank"
@@ -82,7 +82,7 @@ function Footer({ theme }) {
           <h3 className="text-xl font-semibold text-white mb-4">Services</h3>
           <ul className="space-y-3">
             <li>Web Development</li>
-            <li>E-commerce Solutions</li>
+            {/* <li>E-commerce Solutions</li> */}
             <li>Debugging & Maintenance</li>
             <li>Digital Marketing</li>
             <li>UI/UX Design</li>
@@ -116,12 +116,12 @@ function Footer({ theme }) {
           <div className="space-y-4">
             <div className="flex items-start gap-3">
               <FaMapMarkerAlt className="text-blue-500 mt-1" />
-              <p>123 Tech Street, Noida Sector-2, U.P, India</p>
+              <p>Operating remotely across India.</p>
             </div>
 
             <div className="flex items-center gap-3">
               <FaPhoneAlt className="text-blue-500" />
-              <p>+91 6205013565</p>
+              <p>+91 6205013565 , 6207058960</p>
             </div>
 
             <div className="flex items-center gap-3">

@@ -10,7 +10,7 @@ import AboutUs from "./components/AboutUs";
 import OurProcess from "./components/OurProcess";
 import ContactSection from "./components/ContactSection";
 function App() {
-  const [theme, setTheme] = useState(false);
+  const [theme, setTheme] = useState(true);
 
   useEffect(() => {
     const hash = window.location.hash.replace("#", "");
