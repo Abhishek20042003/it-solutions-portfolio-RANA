@@ -44,7 +44,7 @@ const HeroSection = ({ theme }) => {
             that drive growth, efficiency, and innovation for businesses of all
             sizes.
           </p>
-
+                  
           {/* Buttons */}
           <div className="mt-8 flex items-center gap-4">
             <Button navigate={navigateToSection}>Get Started</Button>

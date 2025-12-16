@@ -1,23 +1,46 @@
 import React from "react";
-import { Code2, Wrench, Megaphone } from "lucide-react";
+import {
+  Code2,
+  Bug,
+  Megaphone,
+  BarChart3,
+  Palette,
+  Headphones,
+} from "lucide-react";
 
 const services = [
   {
     icon: <Code2 size={28} />,
     title: "Web Development",
-    desc: "Custom web applications built with modern technologies like React, Node.js, and cloud platforms. Scalable, secure, and performance-optimized.",
+    desc: "We build fast, secure, and scalable web applications using modern technologies like React, Node.js, and cloud platforms, tailored to meet your business needs.",
   },
   {
-    icon: <Wrench size={28} />,
+    icon: <Bug size={28} />,
     title: "Debugging & Maintenance",
-    desc: "24/7 technical support, bug fixes, performance optimization, and continuous monitoring to keep your systems running smoothly.",
+    desc: "Reliable debugging, performance optimization, and continuous maintenance services to ensure your applications run smoothly with minimal downtime.",
   },
   {
     icon: <Megaphone size={28} />,
     title: "Digital Marketing",
-    desc: "SEO, social media marketing, content strategy, and analytics to boost your online presence and drive conversions.",
+    desc: "Comprehensive digital marketing solutions including SEO, social media management, and campaign optimization to increase brand visibility and customer engagement.",
+  },
+  {
+    icon: <BarChart3 size={28} />,
+    title: "Data Analysis & Visualization",
+    desc: "Data-driven insights through advanced analytics, reporting, and visualization to help you make informed business decisions and improve performance.",
+  },
+  {
+    icon: <Palette size={28} />,
+    title: "UI/UX Design",
+    desc: "User-centric UI/UX design services focused on creating intuitive, visually appealing, and engaging digital experiences that enhance usability.",
+  },
+  {
+    icon: <Headphones size={28} />,
+    title: "IT Consulting & Support",
+    desc: "Expert IT consulting and dedicated technical support to guide your digital transformation and provide long-term operational assistance.",
   },
 ];
+
 const ServiceCard = ({ theme }) => {
   return (
     <section
