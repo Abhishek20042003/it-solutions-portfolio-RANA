@@ -3,9 +3,10 @@ import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import ServiceCard from "./components/ServiceCard";
 import SolutionCard from "./components/SolutionCard";
+import Footer from "./components/Footer";
+
 import AdditionBenefits from "./components/AdditionBenefits";
 import AboutUs from "./components/AboutUs";
-import Footer from "./components/Footer";
 import OurProcess from "./components/OurProcess";
 import ContactSection from "./components/ContactSection";
 function App() {

@@ -1,6 +1,6 @@
 import { Users, CheckCircle, Zap, ArrowRight } from "lucide-react";
 import React, { useState } from "react";
-
+import { sendEmail } from "../utils/sendEmail.js";
 export default function ContactSection({ theme }) {
   const [formData, setFormData] = useState({
     fullName: "",
@@ -8,28 +8,33 @@ export default function ContactSection({ theme }) {
     companyName: "",
     projectDetails: "",
   });
-  const handleSubmitForm = (e) => {
+  const handleSubmitForm = async (e) => {
     e.preventDefault();
 
-    const formData = new FormData(e.target);
-    const { fullName, email, companyName, projectDetails } = {
-      fullName: formData.get("fullName"),
-      email: formData.get("email"),
-      companyName: formData.get("companyName"),
-      projectDetails: formData.get("projectDetails"),
-    };
+    const form = e.target;
+    const formData = new FormData(form);
+    const fullName = formData.get("fullName");
+    const email = formData.get("email");
+    const companyName = formData.get("companyName");
+    const projectDetails = formData.get("projectDetails");
 
-    //validation can be added here
-
+    // Basic validation
     if (!fullName || !email || !projectDetails) {
       alert("Please fill in all required fields.");
       return;
     }
-    setFormData({ fullName, email, companyName, projectDetails });
 
-    alert("Thank you for reaching out! We will get back to you soon.");
-    e.target.reset();
+    try {
+      await sendEmail(form);
+
+      alert("Thank you for reaching out! We will contact you soon.");
+      form.reset();
+    } catch (error) {
+      console.error("Email send error:", error);
+      alert("Something went wrong. Please try again later.");
+    }
   };
+
   return (
     <section
       id="contact"

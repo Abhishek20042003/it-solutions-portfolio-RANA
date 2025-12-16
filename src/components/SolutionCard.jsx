@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowRight } from "lucide-react";
 import { solutions } from "../assets/data";
+
 const SolutionCard = ({ theme }) => {
   return (
     <section
@@ -8,42 +9,48 @@ const SolutionCard = ({ theme }) => {
       className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-10`}
     >
       <div className="max-w-7xl mx-auto px-6">
-        <section
-          className={`${theme ? "bg-[#1C2636]" : "bg-white"} py-20 px-6`}
-        >
+        {/* Header */}
+        <section className="py-20 px-6">
           <div className="max-w-4xl mx-auto text-center">
-            {/* Badge */}
             <span className="inline-block mb-6 rounded-full bg-blue-100 px-5 py-2 text-sm font-medium text-blue-600">
               Platform Solutions
             </span>
 
-            {/* Heading */}
             <h1
-              className={`text-4xl md:text-5xl font-bold ${
+              className={`text-4xl md:text-5xl font-bold mb-6 ${
                 theme ? "text-white" : "text-gray-900"
-              } mb-6`}
+              }`}
             >
               Custom Platform Development
             </h1>
 
-            {/* Description */}
             <p
-              className={`text-lg ${
+              className={`text-lg max-w-3xl mx-auto ${
                 theme ? "text-gray-300" : "text-gray-600"
-              } max-w-3xl mx-auto`}
+              }`}
             >
               We build powerful, scalable platforms tailored to your industry
               and business model.
             </p>
           </div>
         </section>
+
+        {/* Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {solutions.map((item, index) => (
             <div
               key={index}
-              className={`group ${
-                theme ? "bg-[#1c26368a]" : "bg-white"
-              } border border-gray-200 rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl`}
+              className={`
+                group rounded-2xl overflow-hidden border transition-all duration-500 ease-out
+                hover:-translate-y-2
+                hover:shadow-[0_0_40px_rgba(59,130,246,0.45)]
+                hover:ring-1 hover:ring-blue-500/50
+                ${
+                  theme
+                    ? "bg-[#1c2636] border-white/10"
+                    : "bg-white border-gray-200"
+                }
+              `}
             >
               {/* Image */}
               <div className="overflow-hidden">
@@ -71,7 +78,7 @@ const SolutionCard = ({ theme }) => {
                 >
                   {item.desc}
                 </p>
-                {/* Bullet Points */}
+
                 <ul className="mt-6 space-y-3">
                   {item.points.map((point, i) => (
                     <li
@@ -86,8 +93,7 @@ const SolutionCard = ({ theme }) => {
                   ))}
                 </ul>
 
-                {/* Learn More */}
-                <button className="mt-8 inline-flex items-center gap-2 text-blue-600 font-medium group-hover:gap-3 transition-all">
+                <button className="mt-8 inline-flex items-center gap-2 text-blue-600 font-medium transition-all group-hover:gap-3">
                   Learn More
                   <ArrowRight size={18} />
                 </button>
