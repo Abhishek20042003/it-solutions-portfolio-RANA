@@ -6,7 +6,7 @@ const AdditionBenefits = ({ theme }) => {
       <div className="max-w-7xl mx-auto px-6">
         <div
           className={`${
-            theme ? "bg-gray-500" : "bg-blue-50"
+            theme ? "bg-gray-700" : "bg-blue-50"
           } rounded-3xl p-10 lg:p-16 grid gap-10 lg:grid-cols-2 items-center`}
         >
           {/* Left Content */}

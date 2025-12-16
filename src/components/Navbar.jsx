@@ -97,14 +97,15 @@ function Navbar({ theme, setTheme }) {
         <div
           className={`md:hidden ${
             theme ? "bg-gray-900" : "bg-white"
-          } shadow-lg`}
+          } shadow-lg ${theme ? "text-white" : "text-balck"}  `}
         >
-          <div className="flex flex-col gap-4 px-6 py-6">
+          <div className="flex flex-col gap-4 px-6 py-6 ">
             <button
               onClick={() => {
                 navigateToSection("hero");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               Home
             </button>
@@ -114,6 +115,7 @@ function Navbar({ theme, setTheme }) {
                 navigateToSection("services");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               Services
             </button>
@@ -123,6 +125,7 @@ function Navbar({ theme, setTheme }) {
                 navigateToSection("solutions");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               Solutions
             </button>
@@ -132,15 +135,17 @@ function Navbar({ theme, setTheme }) {
                 navigateToSection("aboutUs");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               About
             </button>
+            <div className="flex justify-around">
+              <Button aria-label="Toggle theme" addTheme={setTheme}>
+                {!theme ? <Sun /> : <Moon />}
+              </Button>
 
-            <Button aria-label="Toggle theme" addTheme={setTheme}>
-              {!theme ? <Sun /> : <Moon />}
-            </Button>
-
-            <Button naviagate={navigateToSection}>Get a Quote</Button>
+              <Button navigate={navigateToSection}>Get a Quote</Button>
+            </div>
           </div>
         </div>
       )}
