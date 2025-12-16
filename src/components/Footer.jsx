@@ -22,7 +22,7 @@ function Footer({ theme }) {
               Dhilabs Solutions{" "}
             </h2>
           </div>
-          
+
           <p className="text-gray-400 leading-relaxed mb-6">
             Transforming businesses through innovative IT solutions and
             cutting-edge technology.
@@ -96,7 +96,7 @@ function Footer({ theme }) {
           <h3 className="text-xl font-semibold text-white mb-4">Founders</h3>
           <ul className="space-y-3 text-gray-400">
             <li className="hover:text-white transition cursor-default">
-              Raushan Kumar
+              Raushan Yadav
             </li>
             <li className="hover:text-white transition cursor-default">
               Abhishek Pandey
