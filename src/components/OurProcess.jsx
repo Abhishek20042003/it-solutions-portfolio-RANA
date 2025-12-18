@@ -49,7 +49,11 @@ export default function OurProcess({ theme }) {
           {steps.map((step) => (
             <div
               key={step.id}
-              className="rounded-2xl border border-blue-100 bg-blue-50/40 p-8 hover:shadow-lg transition"
+              className={`rounded-2xl border   p-8 hover:shadow-lg 
+             ${theme ? " bg-slate-900" : "bg-white"}  border-slate-800 
+shadow-lg transition-all duration-300 
+hover:-translate-y-1 hover:shadow-blue-600/20
+              `}
             >
               {/* Step Number */}
               <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-blue-600 text-white text-lg font-semibold mb-6">
@@ -68,7 +72,7 @@ export default function OurProcess({ theme }) {
               {/* Description */}
               <p
                 className={`text-gray-600 text-sm leading-relaxed ${
-                  theme ? "text-gray-900" : "text-gray-600"
+                  theme ? "text-white" : "text-gray-600"
                 }`}
               >
                 {step.description}
