@@ -6,7 +6,7 @@ const AdditionBenefits = ({ theme }) => {
       <div className="max-w-7xl mx-auto px-6">
         <div
           className={`${
-            theme ? "bg-gray-700" : "bg-blue-50"
+            theme ? "bg-gray-800" : "bg-blue-50"
           } rounded-3xl p-10 lg:p-16 grid gap-10 lg:grid-cols-2 items-center`}
         >
           {/* Left Content */}
@@ -36,7 +36,11 @@ const AdditionBenefits = ({ theme }) => {
                   ✓
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900">
+                  <h4
+                    className={`font-semibold ${
+                      theme ? "text-stone-100" : "text-gray-900"
+                    } `}
+                  >
                     Experienced Team
                   </h4>
                   <p
@@ -44,7 +48,7 @@ const AdditionBenefits = ({ theme }) => {
                       theme ? "text-gray-300" : "text-gray-600"
                     }`}
                   >
-                    Expert developers with 10+ years average experience
+                    Expert developers with 5+ years average experience
                   </p>
                 </div>
               </div>
@@ -55,7 +59,11 @@ const AdditionBenefits = ({ theme }) => {
                   ✓
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900">
+                  <h4
+                    className={`font-semibold ${
+                      theme ? "text-stone-100" : "text-gray-900"
+                    } `}
+                  >
                     Agile Methodology
                   </h4>
                   <p
@@ -74,7 +82,11 @@ const AdditionBenefits = ({ theme }) => {
                   ✓
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900">
+                  <h4
+                    className={`font-semibold ${
+                      theme ? "text-stone-100" : "text-gray-900"
+                    } `}
+                  >
                     Cost-Effective
                   </h4>
                   <p

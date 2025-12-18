@@ -44,7 +44,7 @@ const HeroSection = ({ theme }) => {
             that drive growth, efficiency, and innovation for businesses of all
             sizes.
           </p>
-                  
+
           {/* Buttons */}
           <div className="mt-8 flex items-center gap-4">
             <Button navigate={navigateToSection}>Get Started</Button>
@@ -61,11 +61,14 @@ const HeroSection = ({ theme }) => {
         </div>
 
         {/* Right Image */}
-        <div className="relative">
+        <div className="relative ">
           <img
             src="https://res.cloudinary.com/dqawto0z4/image/upload/v1765621063/hero_j3nmjg.jpg"
             alt="Hero"
-            className="mt-12 w-full h-137.5 object-cover rounded-2xl shadow-lg"
+            className="mt-12 w-full h-137.5 object-cover rounded-2xl shadow-lg transition-all duration-500 ease-out
+                hover:-translate-y-2
+                hover:shadow-[0_0_40px_rgba(59,130,246,0.8)]
+                hover:ring-1 hover:ring-blue-500/50"
           />
         </div>
       </div>
