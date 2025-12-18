@@ -29,7 +29,7 @@ const AboutUs = ({ theme }) => {
               theme ? "text-white" : "text-gray-900"
             } leading-tight mb-6`}
           >
-            Dhilabs Solutions Since 2025
+            Dhilabs Solutions
           </h2>
 
           {/* Description */}

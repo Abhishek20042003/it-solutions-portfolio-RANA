@@ -82,7 +82,7 @@ export default function ContactSection({ theme }) {
                 id="fullName"
                 name="fullName"
                 type="text"
-                placeholder="John Doe"
+                placeholder="XYZ "
                 className={`w-full rounded-full ${
                   theme ? "bg-gray-700 text-white" : "bg-gray-200"
                 } px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500`}
@@ -103,7 +103,7 @@ export default function ContactSection({ theme }) {
                 id="email"
                 name="email"
                 type="email"
-                placeholder="john@company.com"
+                placeholder="xyz@gmail.com"
                 className={`w-full rounded-full ${
                   theme ? "bg-gray-700 text-white" : "bg-gray-200"
                 } px-6 py-4 outline-none focus:ring-2 focus:ring-blue-500`}
