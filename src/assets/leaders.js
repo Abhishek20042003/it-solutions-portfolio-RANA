@@ -48,7 +48,8 @@ const leaders = [
     role: "CIO & Co-Founder",
     description:
       "Operations expert with a proven track record in streamlining processes and building high-performing teams that deliver excellence.",
-    image: "/images/ayan.jpg",
+    image:
+      "https://res.cloudinary.com/dqawto0z4/image/upload/v1766134552/ayanPhoto_odnugx.png",
     highlight: true,
     socials: {
       linkedin: "#",
