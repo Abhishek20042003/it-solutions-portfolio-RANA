@@ -2,9 +2,9 @@ const leaders = [
   {
     id: 1,
     name: "Raushan Kumar",
-    role: "CTO & Co-Founder",
+    role: " Co-Founder",
     description:
-      "Visionary leader with 3+ years of experience in scaling startups and driving technological innovation in enterprise solutions.",
+      "Visionary leader with  experience in scaling startups and driving technological innovation in enterprise solutions.",
     image:
       "https://res.cloudinary.com/dqawto0z4/image/upload/v1766132567/raushanPhoto_kqcp52.png",
     socials: {
@@ -16,7 +16,7 @@ const leaders = [
   {
     id: 2,
     name: "Abhishek Pandey",
-    role: "COO & Founder",
+    role: " Founder",
     description:
       "Strategic thinker and product innovator, passionate about building solutions that solve real-world business challenges at scale.",
     image:
@@ -31,7 +31,7 @@ const leaders = [
   {
     id: 3,
     name: "Neeraj Shukla",
-    role: "CEO & Co-Founder",
+    role: "Co-Founder",
     description:
       "Operations expert with a proven track record in streamlining processes and building high-performing teams that deliver excellence.",
     image:
@@ -45,7 +45,7 @@ const leaders = [
   {
     id: 4,
     name: "Ayan Ali",
-    role: "CIO & Co-Founder",
+    role: "Co-Founder",
     description:
       "Operations expert with a proven track record in streamlining processes and building high-performing teams that deliver excellence.",
     image:

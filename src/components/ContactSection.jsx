@@ -153,6 +153,7 @@ export default function ContactSection({ theme }) {
               <h4 className="text-white font-semibold">Call Us | WhatsApp</h4>
               <p className="text-gray-400 text-sm">Mon–Fri 9AM–6PM</p>
               <p className="text-green-400 mt-1">+91 6205013565</p>
+              <p className="text-gray-400 mt-1">+91 6207058960</p>
             </div>
           </div>
 
