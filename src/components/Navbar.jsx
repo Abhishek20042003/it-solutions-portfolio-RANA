@@ -25,7 +25,7 @@ function Navbar({ theme, setTheme }) {
             <span
               className={`ml-3 font-bold text-xl ${
                 theme ? "text-gray-100" : "text-black"
-              }`}
+              } bg-gradient-to-r from-blue-600 via-blue-700 to-blue-600 bg-clip-text text-transparent`}
             >
               DhiLabs Solutions
             </span>

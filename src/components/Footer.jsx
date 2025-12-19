@@ -1,6 +1,4 @@
 import {
-  FaFacebookF,
-  FaTwitter,
   FaLinkedinIn,
   FaInstagram,
   FaMapMarkerAlt,
@@ -11,7 +9,7 @@ import { navigateToSection } from "../assets/data";
 function Footer({ theme }) {
   return (
     <footer className="bg-linear-to-r from-[#030712] to-[#0e1a2f] text-gray-300">
-      <div className="max-w-7xl mx-auto px-6 py-16 grid gap-12 md:grid-cols-5">
+      <div className="max-w-7xl mx-auto px-6 py-16 grid gap-12 md:grid-cols-4">
         {/* Brand Section */}
         <div className="md:col-span-1">
           <div className="flex items-center gap-3 mb-4">
@@ -27,23 +25,6 @@ function Footer({ theme }) {
             Transforming businesses through innovative Dhilabs Solutions and
             cutting-edge technology.
           </p>
-
-          <div className="flex gap-4 text-lg">
-            {/* <FaFacebookF className="hover:text-white cursor-pointer" /> */}
-            {/* <FaTwitter className="hover:text-white cursor-pointer" /> */}
-            <a
-              href="https://www.linkedin.com/in/dhilabs-solutions-ab4276394/"
-              target="_blank"
-            >
-              <FaLinkedinIn className="hover:text-white cursor-pointer" />
-            </a>
-            <a
-              href="https://www.instagram.com/dhilabs_solutions/?igsh=MWNlMGk2empseGRlZA%3D%3D#"
-              target="_blank"
-            >
-              <FaInstagram className="hover:text-white cursor-pointer" />
-            </a>
-          </div>
         </div>
 
         {/* Quick Links */}
@@ -92,23 +73,6 @@ function Footer({ theme }) {
         </div>
 
         {/* Founders */}
-        <div>
-          <h3 className="text-xl font-semibold text-white mb-4">Founders</h3>
-          <ul className="space-y-3 text-gray-400">
-            <li className="hover:text-white transition cursor-default">
-              Raushan Yadav
-            </li>
-            <li className="hover:text-white transition cursor-default">
-              Abhishek Pandey
-            </li>
-            <li className="hover:text-white transition cursor-default">
-              Neeraj Shukla
-            </li>
-            <li className="hover:text-white transition cursor-default">
-              Ayan Ali
-            </li>
-          </ul>
-        </div>
 
         {/* Contact */}
         <div>

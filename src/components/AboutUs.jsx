@@ -34,7 +34,9 @@ const AboutUs = ({ theme }) => {
               theme ? "text-white" : "text-gray-900"
             } leading-tight mb-6`}
           >
-            Dhilabs Solutions
+            <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-800 bg-clip-text text-transparent">
+              Dhilabs Solutions
+            </span>{" "}
           </h2>
 
           {/* Description */}
