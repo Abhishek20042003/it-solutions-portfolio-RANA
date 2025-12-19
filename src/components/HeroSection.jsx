@@ -121,6 +121,7 @@ const HeroSection = ({ theme }) => {
 
           <motion.img
             src="https://res.cloudinary.com/dqawto0z4/image/upload/v1765621063/hero_j3nmjg.jpg"
+            // src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.techtraininghq.com%2Fwp-content%2Fuploads%2F2024%2F01%2FThe-Rising-Role-of-Technology-for-Small-and-Mid-Sized-Businesses.jpg&f=1&nofb=1&ipt=cc76e7ce9bb749f15930f06c3136c4cb9a0d52e072cb14c431baa44758ddd3a1"
             alt="Hero"
             className="relative w-full h-auto object-cover rounded-3xl shadow-2xl border border-blue-500/20"
             whileHover={{
