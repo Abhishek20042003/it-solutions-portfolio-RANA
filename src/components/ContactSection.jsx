@@ -38,7 +38,9 @@ export default function ContactSection({ theme }) {
   return (
     <section
       id="contact"
-      className="min-h-screen bg-black py-24 px-6 flex flex-col items-center"
+      className={`min-h-screen ${
+        theme ? " bg-black" : "bg-white"
+      } py-24 px-6 flex flex-col items-center`}
     >
       {/* ================= TOP INTRO ================= */}
       <div className="w-full text-center mb-20">
@@ -47,7 +49,11 @@ export default function ContactSection({ theme }) {
           Get In Touch
         </div>
 
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
+        <h1
+          className={`text-4xl md:text-5xl lg:text-6xl font-extrabold ${
+            theme ? "text-white" : " text-black"
+          }  leading-tight`}
+        >
           Let's Build Something{" "}
           <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
             Amazing Together
