@@ -45,17 +45,27 @@ const stacks = [
   },
 ];
 
-export default function TechnologyStack() {
+export default function TechnologyStack({ theme }) {
   return (
-    <section className="bg-gradient-to-b from-[#020617] via-[#020617] to-black py-24 px-6">
+    <section
+      className={`${
+        theme
+          ? "bg-gradient-to-b from-[#020617] via-[#020617] to-black"
+          : "bg-white"
+      } py-24 px-6`}
+    >
       <div className="max-w-7xl mx-auto">
         {/* Container */}
         <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-white/5 to-white/0 backdrop-blur-xl p-14">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-20">
-            <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight">
+            <h2
+              className={`${
+                theme ? "text-white" : "text-black"
+              }text-4xl md:text-5xl font-extrabold  tracking-tight`}
+            >
               Crafted with a World-Class{" "}
-              <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent mb-2">
                 Technology Stack
               </span>
             </h2>

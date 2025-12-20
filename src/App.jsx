@@ -30,14 +30,12 @@ function App() {
       <Navbar theme={theme} setTheme={setTheme} />
       <HeroSection theme={theme} />
       <ServiceCard theme={theme} />
-      <TechnologyStack />
+      <TechnologyStack theme={theme} />
       <AdditionBenefits theme={theme} />
       <SolutionCard theme={theme} />
       <AboutUs theme={theme} />
       <OurProcess theme={theme} />
-
       <LeadershipSection theme={theme} />
-
       <ContactSection theme={theme} />
       <Footer />
     </div>

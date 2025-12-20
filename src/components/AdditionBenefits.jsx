@@ -29,7 +29,7 @@ export default function WhyChooseEarlyZen({ theme = true }) {
   ];
 
   return (
-    <section className="bg-black py-24 px-6 pd-6">
+    <section className={`${theme ? "bg-black" : "bg-white"} py-24 px-6 pd-6`}>
       <div className="max-w-7xl mx-auto">
         {/* Glass Container */}
         <div className="rounded-3xl bg-gradient-to-br from-[#1e293b] to-[#0b1220] border border-white/10 px-10 py-16 shadow-xl">
