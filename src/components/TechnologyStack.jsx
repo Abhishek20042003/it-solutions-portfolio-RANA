@@ -50,23 +50,23 @@ export default function TechnologyStack({ theme }) {
     <section
       className={`${
         theme
-          ? "bg-gradient-to-b from-[#020617] via-[#020617] to-black"
+          ? "bg-linear-to-b from-[#020617] via-[#020617] to-black"
           : "bg-white"
       } py-24 px-6`}
     >
       <div className="max-w-7xl mx-auto">
         {/* Container */}
-        <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-white/5 to-white/0 backdrop-blur-xl p-14">
+        <div className="relative rounded-3xl border border-white/10 bg-linear-to-br from-white/5 to-white/0 backdrop-blur-xl p-14">
           {/* Header */}
           <div className="text-center max-w-3xl mx-auto mb-20">
             <h2
               className={`${
-                theme ? "text-white" : "text-black"
-              }text-4xl md:text-5xl font-extrabold  tracking-tight`}
+                theme ? "text-white" : "text-gray-700"
+              } text-4xl md:text-5xl font-extrabold  tracking-tight`}
             >
-              Crafted with a World-Class{" "}
-              <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent mb-2">
-                Technology Stack
+              Fuelled by Modern,{" "}
+              <span className="bg-linear-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent mb-2">
+                Scalable Technologies
               </span>
             </h2>
             <p className="mt-6 text-gray-400 text-lg leading-relaxed">

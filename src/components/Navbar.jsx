@@ -19,16 +19,22 @@ function Navbar({ theme, setTheme }) {
             className="flex items-center cursor-pointer"
             onClick={() => navigateToSection("hero")}
           >
-            <div className="w-10 h-10 bg-linear-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">DLS</span>
+            <div className="w-50 h-50  rounded-lg flex items-center justify-center">
+              {/* <span className="text-white font-bold text-xl">DLS</span> */}
+              <img
+                src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766394533/logo_l03kmy.png"
+                alt=""
+                // height="150px"
+                // width="150px"
+              />
             </div>
-            <span
+            {/* <span
               className={`ml-3 font-bold text-xl ${
                 theme ? "text-gray-100" : "text-black"
               } bg-gradient-to-r from-blue-600 via-blue-700 to-blue-600 bg-clip-text text-transparent`}
             >
               DhiLabs Solutions
-            </span>
+            </span> */}
           </div>
 
           {/* Desktop Navigation */}
