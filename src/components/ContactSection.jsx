@@ -1,15 +1,15 @@
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
-import React, { useState } from "react";
+// import React, { useState } from "react";
 import { sendEmail } from "../utils/sendEmail.js";
 import { FaInstagram, FaLinkedinIn, FaGithub } from "react-icons/fa";
 
 export default function ContactSection({ theme }) {
-  const [formData, setFormData] = useState({
-    fullName: "",
-    email: "",
-    companyName: "",
-    projectDetails: "",
-  });
+  // const [formData, setFormData] = useState({
+  //   fullName: "",
+  //   email: "",
+  //   companyName: "",
+  //   projectDetails: "",
+  // });
 
   const handleSubmitForm = async (e) => {
     e.preventDefault();
@@ -22,6 +22,17 @@ export default function ContactSection({ theme }) {
 
     if (!fullName || !email || !projectDetails) {
       alert("Please fill in all required fields.");
+      return;
+    }
+    //validating email's format
+    if (
+      !(
+        email.includes("@") &&
+        email.includes(".") &&
+        email.lastIndexOf(".") > email.lastIndexOf("@")
+      )
+    ) {
+      alert("Email should be valid, Ex.- abc@gmail.com");
       return;
     }
 
@@ -109,8 +120,10 @@ export default function ContactSection({ theme }) {
               <option>Select a service...</option>
               <option>Web Development</option>
               <option>App Development</option>
+              <option>Digital Marketing</option>
               <option>UI/UX Design</option>
               <option>SEO</option>
+              <option>Others</option>
             </select>
 
             {/* Message */}
@@ -124,7 +137,7 @@ export default function ContactSection({ theme }) {
             {/* Submit */}
             <button
               type="submit"
-              className="w-full py-4 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-semibold text-lg flex items-center justify-center gap-3 hover:opacity-90 transition"
+              className="w-full py-4 rounded-xl bg-linear-to-r from-blue-600 to-indigo-600 text-white font-semibold text-lg flex items-center justify-center gap-3 hover:opacity-90 transition"
             >
               Send Message
               <span className="border border-white/40 rounded-full w-6 h-6 flex items-center justify-center">
@@ -137,7 +150,7 @@ export default function ContactSection({ theme }) {
         {/* RIGHT : CONTACT / INFO */}
         <div className="flex flex-col gap-8">
           {/* Email */}
-          <div className="bg-gradient-to-r from-[#0f172a] to-[#020617] rounded-2xl p-8 flex items-center gap-5 border border-blue-600/40">
+          <div className="bg-linear-to-r from-[#0f172a] to-[#020617] rounded-2xl p-8 flex items-center gap-5 border border-blue-600/40">
             <div className="w-12 h-12 rounded-xl bg-blue-600 flex items-center justify-center text-white">
               <Mail />
             </div>
@@ -151,7 +164,7 @@ export default function ContactSection({ theme }) {
           </div>
 
           {/* Call */}
-          <div className="bg-gradient-to-r from-[#052e16] to-[#020617] rounded-2xl p-8 flex items-center gap-5 border border-green-600/40">
+          <div className="bg-linear-to-r from-[#052e16] to-[#020617] rounded-2xl p-8 flex items-center gap-5 border border-green-600/40">
             <div className="w-12 h-12 rounded-xl bg-green-600 flex items-center justify-center text-white">
               <Phone />
             </div>
@@ -164,23 +177,23 @@ export default function ContactSection({ theme }) {
           </div>
 
           {/* Visit */}
-          <div className="bg-gradient-to-r from-[#2e1065] to-[#020617] rounded-2xl p-8 flex items-center gap-5 border border-purple-600/40">
-            <div className="w-12 h-12 rounded-xl bg-purple-600 flex items-center justify-center text-white">
+          {/* <div className="bg-linear-to-r from-[#2e1065] to-[#020617] rounded-2xl p-8 flex items-center gap-5 border border-purple-600/40"> */}
+          {/* <div className="w-12 h-12 rounded-xl bg-purple-600 flex items-center justify-center text-white">
               <MapPin />
-            </div>
-            <div>
-              <h4 className="text-white font-semibold">Visit Us</h4>
+            </div> */}
+          {/* <div>
+              <h4 className="text-white font-semibold"> Us</h4>
               <p className="text-gray-400 text-sm">Schedule an appointment</p>
               <p className="text-purple-400 mt-1">
                 Noida
                 <br />
                 U.P, India
               </p>
-            </div>
-          </div>
+            </div> */}
+          {/* </div> */}
 
           {/* Quick Response */}
-          <div className="bg-gradient-to-br from-[#0f172a] to-[#020617] rounded-3xl p-10 text-center mt-6">
+          <div className="bg-linear-to-br from-[#0f172a] to-[#020617] rounded-3xl p-10 text-center mt-6">
             <div className="w-14 h-14 mx-auto mb-5 rounded-2xl bg-blue-600 flex items-center justify-center text-white">
               <Clock />
             </div>

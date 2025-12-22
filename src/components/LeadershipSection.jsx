@@ -7,7 +7,11 @@ export default function LeadershipSection({ theme }) {
       <div className="max-w-7xl mx-auto">
         {/* Badge */}
         <div className="flex justify-center mb-6">
-          <span className="px-5 py-2 rounded-full bg-white/10 text-sm text-gray-300">
+          <span
+            className={`px-5 py-2 rounded-full ${
+              theme ? "bg-white/10" : "bg-black"
+            }   text-sm ${theme ? "text-gray-300" : "text-black"} `}
+          >
             Our Leadership
           </span>
         </div>
