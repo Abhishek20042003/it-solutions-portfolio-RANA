@@ -22,7 +22,7 @@ function Navbar({ theme, setTheme }) {
             <div className="w-50 h-50  rounded-lg flex items-center justify-center">
               {/* <span className="text-white font-bold text-xl">DLS</span> */}
               <img
-                src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766394533/logo_l03kmy.png"
+                src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766478114/logo_webp_pgjpqr.webp"
                 alt=""
                 // height="150px"
                 // width="150px"
