@@ -79,7 +79,7 @@ const HeroSection = ({ theme }) => {
           >
             <motion.button
               onClick={() => navigateToSection("contact")}
-              className="group px-6 py-3 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 text-white font-medium flex items-center gap-2"
+              className="group px-6 py-3 rounded-xl bg-linear-to-r from-blue-600 to-purple-600 text-white font-medium flex items-center gap-2"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
             >
