@@ -12,7 +12,7 @@ import ContactSection from "./components/ContactSection";
 import TechnologyStack from "./components/TechnologyStack";
 import LeadershipSection from "./components/LeadershipSection.jsx";
 function App() {
-  const [theme, setTheme] = useState(false);
+  const [theme, setTheme] = useState(true);
 
   useEffect(() => {
     const hash = window.location.hash.replace("#", "");
