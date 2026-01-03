@@ -22,7 +22,6 @@ function Navbar() {
             onClick={() => navigateToSection("hero")}
           >
             <div className="w-50 h-50  rounded-lg flex items-center justify-center">
-              {/* <span className="text-white font-bold text-xl">DLS</span> */}
               <img
                 src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766597283/ChatGPT_Image_Dec_24__2025__10_45_36_PM-removebg-preview_wo8ou0.png"
                 alt=""
@@ -139,7 +138,7 @@ function Navbar() {
               About
             </button>
             <div className="flex justify-around">
-              <Button aria-label="Toggle theme" addTheme={setTheme}>
+              <Button aria-label="Toggle theme">
                 {!theme ? <Sun /> : <Moon />}
               </Button>
 
