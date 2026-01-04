@@ -21,7 +21,7 @@ const leaders = [
     description:
       "Leads the technology strategy and product architecture, ensuring scalable, secure, and high-performance solutions. Passionate about innovation and modern engineering practices.",
     image:
-      "https://res.cloudinary.com/dqawto0z4/image/upload/v1766132567/raushanPhoto_kqcp52.png",
+      "https://res.cloudinary.com/dqawto0z4/image/upload/v1767543596/raushan_Photo_k7wjnh.jpg",
     socials: {
       linkedin: "https://www.linkedin.com/in/raushanraie01/",
       twitter: "#",
