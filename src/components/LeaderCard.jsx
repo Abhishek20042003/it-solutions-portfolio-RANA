@@ -8,7 +8,7 @@ export default function LeaderCard({ leader, theme }) {
       className={`relative rounded-3xl p-8 text-center transition-all duration-500 hover:-translate-y-3
       ${
         highlight
-          ? "bg-gradient-to-br from-purple-500/20 to-indigo-500/10 border border-purple-400/30"
+          ? "bg-linear-to-br from-purple-500/20 to-indigo-500/10 border border-purple-400/30"
           : theme
           ? "bg-[#0b1220] border border-white/10"
           : "bg-white border border-gray-200"
