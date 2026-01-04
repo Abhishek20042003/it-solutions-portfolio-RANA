@@ -1,6 +1,8 @@
-import React from "react";
+import React, { useContext } from "react";
+import ThemeContext from "../store/theme";
 
-const AboutUs = ({ theme }) => {
+const AboutUs = () => {
+  const { theme } = useContext(ThemeContext);
   return (
     <section
       id="aboutUs"

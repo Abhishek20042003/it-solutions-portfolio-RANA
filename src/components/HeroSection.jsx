@@ -1,9 +1,11 @@
-import React from "react";
+import React, { useContext } from "react";
 import { Zap, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { navigateToSection } from "../assets/data";
+import ThemeContext from "../store/theme";
 
-const HeroSection = ({ theme }) => {
+const HeroSection = () => {
+  const { theme } = useContext(ThemeContext);
   return (
     <section
       id="hero"

@@ -1,10 +1,12 @@
-import React, { useState } from "react";
+import React, { useState, useContext } from "react";
 import Button from "./Button";
 import { Sun, Moon, Menu, X } from "lucide-react";
 import { navigateToSection } from "../assets/data";
+import ThemeContext from "../store/theme";
 
-function Navbar({ theme, setTheme }) {
-  const [open, setOpen] = useState(false); // ⭐ added
+function Navbar() {
+  const [open, setOpen] = useState(false);
+  const { theme } = useContext(ThemeContext);
 
   return (
     <nav
@@ -20,21 +22,11 @@ function Navbar({ theme, setTheme }) {
             onClick={() => navigateToSection("hero")}
           >
             <div className="w-50 h-50  rounded-lg flex items-center justify-center">
-              {/* <span className="text-white font-bold text-xl">DLS</span> */}
               <img
                 src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766597283/ChatGPT_Image_Dec_24__2025__10_45_36_PM-removebg-preview_wo8ou0.png"
                 alt=""
-                // height="150px"
-                // width="150px"
               />
             </div>
-            {/* <span
-              className={`ml-3 font-bold text-xl ${
-                theme ? "text-gray-100" : "text-black"
-              } bg-gradient-to-r from-blue-600 via-blue-700 to-blue-600 bg-clip-text text-transparent`}
-            >
-              DhiLabs Solutions
-            </span> */}
           </div>
 
           {/* Desktop Navigation */}
@@ -76,7 +68,7 @@ function Navbar({ theme, setTheme }) {
             </button>
 
             {/* Theme Toggle */}
-            <Button aria-label="Toggle theme" addTheme={setTheme}>
+            <Button aria-label="Toggle theme">
               {!theme ? (
                 <Sun className="h-5 w-5" />
               ) : (
@@ -146,7 +138,7 @@ function Navbar({ theme, setTheme }) {
               About
             </button>
             <div className="flex justify-around">
-              <Button aria-label="Toggle theme" addTheme={setTheme}>
+              <Button aria-label="Toggle theme">
                 {!theme ? <Sun /> : <Moon />}
               </Button>
 
