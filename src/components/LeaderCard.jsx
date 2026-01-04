@@ -1,69 +1,107 @@
 import { FaLinkedinIn, FaTwitter, FaGithub } from "react-icons/fa";
+import { useState } from "react";
 
 export default function LeaderCard({ leader, theme }) {
-  const { name, role, description, image, socials, highlight } = leader;
+  const { name, role, description, image, socials } = leader;
+  const [hover, setHover] = useState(false);
 
   return (
     <div
-      className={`relative rounded-3xl p-8 text-center transition-all duration-500 hover:-translate-y-3
-      ${
-        highlight
-          ? "bg-gradient-to-br from-purple-500/20 to-indigo-500/10 border border-purple-400/30"
-          : theme
-          ? "bg-[#0b1220] border border-white/10"
-          : "bg-white border border-gray-200"
-      } hover:-translate-y-2
-                hover:shadow-[0_0_40px_rgba(59,130,246,0.35)]
-                hover:ring-1 hover:ring-blue-500/40 `}
+      style={{
+        background: theme ? "#0b1220" : "#ffffff",
+        borderRadius: "24px",
+        padding: "32px",
+        textAlign: "center",
+        border: theme ? "1px solid rgba(255,255,255,0.1)" : "1px solid #e5e7eb",
+        transition: "transform 0.4s ease, box-shadow 0.4s ease",
+        transform: hover ? "translateY(-8px)" : "none",
+        boxShadow: hover
+          ? "0 0 40px rgba(99,102,241,0.35)"
+          : "none",
+      }}
+      onMouseEnter={() => setHover(true)}
+      onMouseLeave={() => setHover(false)}
     >
       {/* Avatar */}
-      <div className="relative mb-6 flex justify-center ">
-        <img
-          src={image}
-          alt={name}
-          className="w-35 h-35 rounded-full overflow-hidden  border-4 border-purple-500/60 p"
-        />
+      <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
+        <div
+          style={{
+            width: 144,
+            height: 144,
+            borderRadius: "50%",
+            padding: 4,
+            background:
+              "linear-gradient(135deg, #8b5cf6, #6366f1, #ec4899)",
+          }}
+        >
+          <img
+            src={image}
+            alt={name}
+            onError={(e) => {
+              e.target.src =
+                "https://ui-avatars.com/api/?name=" +
+                encodeURIComponent(name) +
+                "&background=7c3aed&color=fff&size=256";
+            }}
+            style={{
+              width: "100%",
+              height: "100%",
+              borderRadius: "50%",
+              // objectFit: "cover",
+              // objectPosition: "center",
+              background: "#fff",
+              transition: "transform 0.5s ease",
+              transform: hover ? "scale(1.1)" : "scale(1)",
+            }}
+          />
+        </div>
       </div>
 
       {/* Name */}
       <h3
-        className={`text-xl font-semibold ${
-          theme ? "text-white" : "text-gray-900"
-        }`}
+        style={{
+          fontSize: 20,
+          fontWeight: 600,
+          color: theme ? "#ffffff" : "#111827",
+        }}
       >
         {name}
       </h3>
 
       {/* Role */}
-      <p className="mt-1 text-sm text-purple-400 font-medium">{role}</p>
+      <p style={{ fontSize: 14, color: "#8b5cf6", marginTop: 4 }}>
+        {role}
+      </p>
 
       {/* Description */}
       <p
-        className={`mt-4 text-sm leading-relaxed ${
-          theme ? "text-gray-400" : "text-gray-600"
-        }`}
+        style={{
+          marginTop: 16,
+          fontSize: 14,
+          lineHeight: 1.6,
+          color: theme ? "#9ca3af" : "#4b5563",
+        }}
       >
         {description}
       </p>
 
       {/* Socials */}
-      <div className="mt-6 flex justify-center gap-4">
-        {socials.linkedin && (
-          <a href={socials.linkedin} target="_blank" rel="noreferrer">
-            <FaLinkedinIn className="w-10 h-10 p-2 rounded-lg bg-white/10 hover:bg-blue-600 hover:text-white transition" />
-          </a>
-        )}
-        {socials.twitter && (
-          <a href={socials.twitter} target="_blank" rel="noreferrer">
-            <FaTwitter className="w-10 h-10 p-2 rounded-lg bg-white/10 hover:bg-sky-500 hover:text-white transition" />
-          </a>
-        )}
-        {socials.github && (
-          <a href={socials.github} target="_blank" rel="noreferrer">
-            <FaGithub className="w-10 h-10 p-2 rounded-lg bg-white/10 hover:bg-gray-700 hover:text-white transition" />
-          </a>
-        )}
+      <div style={{ display: "flex", justifyContent: "center", gap: 16, marginTop: 24 }}>
+        {socials?.linkedin && <FaLinkedinIn style={iconStyle(theme)} />}
+        {socials?.twitter && <FaTwitter style={iconStyle(theme)} />}
+        {socials?.github && <FaGithub style={iconStyle(theme)} />}
       </div>
     </div>
   );
 }
+
+/* Icon style helper */
+const iconStyle = (theme) => ({
+  width: 32,
+  height: 32,
+  padding: 8,
+  borderRadius: 8,
+  background: theme ? "rgba(255,255,255,0.1)" : "rgba(0,0,0,0.05)",
+  cursor: "pointer",
+  transition: "all 0.3s ease",
+});
