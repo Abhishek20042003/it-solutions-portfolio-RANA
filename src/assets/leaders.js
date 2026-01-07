@@ -1,35 +1,6 @@
 const leaders = [
   {
     id: 1,
-    name: "Raushan Kumar",
-    role: " Co-Founder",
-    description:
-      "Visionary leader with  experience in scaling startups and driving technological innovation in enterprise solutions.",
-    image:
-      "https://res.cloudinary.com/dqawto0z4/image/upload/v1767543596/raushan_Photo_k7wjnh.jpg",
-    socials: {
-      linkedin: "https://www.linkedin.com/in/raushanraie01/",
-      twitter: "#",
-      github: "#",
-    },
-  },
-  {
-    id: 2,
-    name: "Abhishek Pandey",
-    role: " Founder",
-    description:
-      "Strategic thinker and product innovator, passionate about building solutions that solve real-world business challenges at scale.",
-    image:
-      "https://res.cloudinary.com/dqawto0z4/image/upload/v1766133171/Gemini_Generated_Image_m2nepam2nepam2ne_drvpzi.png",
-    highlight: true,
-    socials: {
-      linkedin: "#",
-      twitter: "#",
-      github: "#",
-    },
-  },
-  {
-    id: 3,
     name: "Neeraj Shukla",
     role: "Co-Founder",
     description:
@@ -42,6 +13,37 @@ const leaders = [
       github: "#",
     },
   },
+  {
+    id: 2,
+    name: "Raushan Kumar",
+    role: " Co-Founder",
+
+    highlight: true,
+    description:
+      "Visionary leader with  experience in scaling startups and driving technological innovation in enterprise solutions.",
+    image:
+      "https://res.cloudinary.com/dqawto0z4/image/upload/v1767543596/raushan_Photo_k7wjnh.jpg",
+    socials: {
+      linkedin: "https://www.linkedin.com/in/raushanraie01/",
+      twitter: "#",
+      github: "#",
+    },
+  },
+  {
+    id: 3,
+    name: "Abhishek Pandey",
+    role: " Founder",
+    description:
+      "Strategic thinker and product innovator, passionate about building solutions that solve real-world business challenges at scale.",
+    image:
+      "https://res.cloudinary.com/dqawto0z4/image/upload/v1766133171/Gemini_Generated_Image_m2nepam2nepam2ne_drvpzi.png",
+    socials: {
+      linkedin: "#",
+      twitter: "#",
+      github: "#",
+    },
+  },
+
   {
     id: 4,
     name: "Ayan Ali",
