@@ -12,6 +12,7 @@ import ContactSection from "./components/ContactSection";
 import TechnologyStack from "./components/TechnologyStack";
 import LeadershipSection from "./components/LeadershipSection.jsx";
 import ThemeProvider from "./components/ThemeProvider.jsx";
+import Testimonials from "./components/Testimonials.jsx";
 function App() {
   useEffect(() => {
     const hash = window.location.hash.replace("#", "");
@@ -33,6 +34,7 @@ function App() {
         <TechnologyStack />
         <AdditionBenefits />
         <SolutionCard />
+        <Testimonials theme="white" />
         <AboutUs />
         <OurProcess />
         <LeadershipSection />
