@@ -2,7 +2,7 @@ import { FaLinkedinIn, FaTwitter, FaGithub } from "react-icons/fa";
 import { useState } from "react";
 
 export default function LeaderCard({ leader, theme }) {
-  const { name, role, description, image, socials } = leader;
+  const { name, role, description, image, socials, highlight } = leader;
   const [hover, setHover] = useState(false);
 
   return (

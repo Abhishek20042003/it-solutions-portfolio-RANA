@@ -15,7 +15,7 @@ const HeroSection = () => {
           : "bg-linear-to-br from-blue-50 via-indigo-50 to-purple-50"
       }`}
     >
-      <div className="w-full mx-auto px-6 py-16   gap-12 items-center relative z-10">
+      <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
         {/* LEFT CONTENT */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}
@@ -48,10 +48,11 @@ const HeroSection = () => {
             <span className="bg-linear-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
               Business
             </span>{" "}
-            with
+            with <br />
             <span className={theme ? "text-gray-100" : "text-gray-900"}>
               Cutting-Edge
             </span>
+            <br />
             <span className="bg-linear-to-r from-violet-600 via-blue-600 to-blue-800 bg-clip-text text-transparent">
               Technology
             </span>{" "}
@@ -104,6 +105,46 @@ const HeroSection = () => {
               View Services
             </motion.button>
           </motion.div>
+        </motion.div>
+
+        {/* RIGHT IMAGE */}
+        <motion.div
+          className="relative"
+          initial={{ opacity: 0, x: 40 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+        >
+          {/* Glow */}
+          <motion.div
+            className="absolute inset-0 bg-linear-to-r from-blue-500 to-purple-500 blur-3xl opacity-20 rounded-3xl"
+            animate={{ scale: [1, 1.1, 1] }}
+            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+          />
+
+          {/* <motion.img
+            src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766478151/hero_webp_dgl1yh.webp"
+            alt="Hero"
+            className="relative w-full h-auto object-cover rounded-3xl shadow-2xl border border-blue-500/20"
+            whileHover={{
+              y: -8,
+              boxShadow: "0 0 50px rgba(59,130,246,0.7)",
+            }}
+            transition={{ duration: 0.4 }}
+          /> */}
+
+          <motion.video
+            src="https://res.cloudinary.com/dqawto0z4/video/upload/v1767691743/earth-rotation_gvcg6r.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="relative w-full h-auto object-cover rounded-3xl shadow-2xl border border-blue-500/20"
+            whileHover={{
+              y: -8,
+              boxShadow: "0 0 50px rgba(59,130,246,0.7)",
+            }}
+            transition={{ duration: 0.4 }}
+          />
         </motion.div>
       </div>
     </section>
