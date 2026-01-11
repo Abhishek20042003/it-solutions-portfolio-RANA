@@ -2,7 +2,7 @@ import { FaLinkedinIn, FaTwitter, FaGithub } from "react-icons/fa";
 import { useState } from "react";
 
 export default function LeaderCard({ leader, theme }) {
-  const { name, role, description, image, socials } = leader;
+  const { name, role, description, image, socials, highlight } = leader;
   const [hover, setHover] = useState(false);
 
   return (
@@ -15,23 +15,22 @@ export default function LeaderCard({ leader, theme }) {
         border: theme ? "1px solid rgba(255,255,255,0.1)" : "1px solid #e5e7eb",
         transition: "transform 0.4s ease, box-shadow 0.4s ease",
         transform: hover ? "translateY(-8px)" : "none",
-        boxShadow: hover
-          ? "0 0 40px rgba(99,102,241,0.35)"
-          : "none",
+        boxShadow: hover ? "0 0 40px rgba(99,102,241,0.35)" : "none",
       }}
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
     >
       {/* Avatar */}
-      <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
+      <div
+        style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}
+      >
         <div
           style={{
             width: 144,
             height: 144,
             borderRadius: "50%",
             padding: 4,
-            background:
-              "linear-gradient(135deg, #8b5cf6, #6366f1, #ec4899)",
+            background: "linear-gradient(135deg, #8b5cf6, #6366f1, #ec4899)",
           }}
         >
           <img
@@ -69,9 +68,7 @@ export default function LeaderCard({ leader, theme }) {
       </h3>
 
       {/* Role */}
-      <p style={{ fontSize: 14, color: "#8b5cf6", marginTop: 4 }}>
-        {role}
-      </p>
+      <p style={{ fontSize: 14, color: "#8b5cf6", marginTop: 4 }}>{role}</p>
 
       {/* Description */}
       <p
@@ -86,7 +83,14 @@ export default function LeaderCard({ leader, theme }) {
       </p>
 
       {/* Socials */}
-      <div style={{ display: "flex", justifyContent: "center", gap: 16, marginTop: 24 }}>
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          gap: 16,
+          marginTop: 24,
+        }}
+      >
         {socials?.linkedin && <FaLinkedinIn style={iconStyle(theme)} />}
         {socials?.twitter && <FaTwitter style={iconStyle(theme)} />}
         {socials?.github && <FaGithub style={iconStyle(theme)} />}
