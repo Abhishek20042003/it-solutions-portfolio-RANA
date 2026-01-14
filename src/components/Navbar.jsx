@@ -21,11 +21,20 @@ function Navbar() {
             className="flex items-center cursor-pointer"
             onClick={() => navigateToSection("hero")}
           >
-            <div className="w-50 h-50  rounded-lg flex items-center justify-center">
+            <div className="flex items-center gap-3 cursor-pointer">
               <img
-                src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766597283/ChatGPT_Image_Dec_24__2025__10_45_36_PM-removebg-preview_wo8ou0.png"
-                alt=""
+                src="https://res.cloudinary.com/dqawto0z4/image/upload/v1767691631/logo_crop_vjfjnf.png"
+                alt="Dhilabs Logo"
+                className="w-30 h-30 object-contain rounded-md"
               />
+
+              <div
+                className={`text-xl font-bold tracking-wide whitespace-nowrap
+      ${theme ? "text-gray-100" : "text-gray-800"}
+      hover:text-blue-600 transition-colors duration-300`}
+              >
+                Dhilabs Solutions
+              </div>
             </div>
           </div>
 

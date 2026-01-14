@@ -121,9 +121,23 @@ const HeroSection = () => {
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           />
 
-          <motion.img
+          {/* <motion.img
             src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766478151/hero_webp_dgl1yh.webp"
             alt="Hero"
+            className="relative w-full h-auto object-cover rounded-3xl shadow-2xl border border-blue-500/20"
+            whileHover={{
+              y: -8,
+              boxShadow: "0 0 50px rgba(59,130,246,0.7)",
+            }}
+            transition={{ duration: 0.4 }}
+          /> */}
+
+          <motion.video
+            src="https://res.cloudinary.com/dqawto0z4/video/upload/v1767691743/earth-rotation_gvcg6r.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
             className="relative w-full h-auto object-cover rounded-3xl shadow-2xl border border-blue-500/20"
             whileHover={{
               y: -8,
