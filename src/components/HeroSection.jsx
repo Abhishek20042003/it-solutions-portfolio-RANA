@@ -10,9 +10,7 @@ const HeroSection = () => {
     <section
       id="hero"
       className={`mt-6 min-h-screen flex items-center relative overflow-hidden ${
-        theme
-          ? "bg-linear-to-br from-[#070E1B] via-[#0A1628] to-[#0D1B35]"
-          : "bg-linear-to-br from-blue-50 via-indigo-50 to-purple-50"
+        theme ? "bg-black" : "bg-white"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
@@ -115,11 +113,11 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
         >
           {/* Glow */}
-          <motion.div
-            className="absolute inset-0 bg-linear-to-r from-blue-500 to-purple-500 blur-3xl opacity-20 rounded-3xl"
-            animate={{ scale: [1, 1.1, 1] }}
-            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-          />
+          {/* <motion.div */}
+          {/* // className="absolute inset-0 bg-black"
+          // animate={{ scale: [1, 1.1, 1] }}
+          // transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+          /> */}
 
           {/* <motion.img
             src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766478151/hero_webp_dgl1yh.webp"
@@ -133,17 +131,19 @@ const HeroSection = () => {
           /> */}
 
           <motion.video
-            src="https://res.cloudinary.com/dqawto0z4/video/upload/v1767691743/earth-rotation_gvcg6r.mp4"
+            src={
+              theme
+                ? "https://res.cloudinary.com/dqawto0z4/video/upload/v1767691743/earth-rotation_gvcg6r.mp4"
+                : "https://res.cloudinary.com/dqawto0z4/video/upload/v1768594364/white-earth_huzl2z.mp4"
+            }
             autoPlay
             loop
             muted
             playsInline
-            className="relative w-full h-auto object-cover rounded-3xl shadow-2xl border border-blue-500/20"
+            className="relative w-full h-auto object-cover border-none"
             whileHover={{
               y: -8,
-              boxShadow: "0 0 50px rgba(59,130,246,0.7)",
             }}
-            transition={{ duration: 0.4 }}
           />
         </motion.div>
       </div>

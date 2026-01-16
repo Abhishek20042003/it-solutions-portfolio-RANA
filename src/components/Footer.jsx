@@ -20,8 +20,12 @@ function Footer() {
         {/* Brand Section */}
         <div className="md:col-span-1">
           <div className="flex items-center gap-3 mb-4">
-            <div className="bg-blue-600 text-white font-bold px-3 py-2 rounded-lg">
-              DLS
+            <div className="bg-gray-200 text-white font-bold px-1 py-2 rounded-lg">
+              <img
+                src="https://res.cloudinary.com/dqawto0z4/image/upload/v1767691631/logo_crop_vjfjnf.png"
+                alt="Dhilabs Logo"
+                className="w-30 h-30 object-contain rounded-md"
+              />
             </div>
             <h2 className="text-2xl font-semibold ">Dhilabs Solutions </h2>
           </div>
@@ -37,25 +41,25 @@ function Footer() {
           <h3 className="text-xl font-semibolde mb-4">Quick Links</h3>
           <ul className="space-y-3">
             <li
-              className="hover:text-white cursor-pointer"
+              className="hover:text-gray-500 cursor-pointer"
               onClick={() => navigateToSection("hero")}
             >
               Home
             </li>
             <li
-              className="hover:text-white cursor-pointer"
+              className="hover:text-gray-500 cursor-pointer"
               onClick={() => navigateToSection("services")}
             >
               Services
             </li>
             <li
-              className="hover:text-white cursor-pointer"
+              className="hover:text-gray-500 cursor-pointer"
               onClick={() => navigateToSection("solutions")}
             >
               Solutions
             </li>
             <li
-              className="hover:text-white cursor-pointer"
+              className="hover:text-gray-500 over:text-white cursor-pointer"
               onClick={() => navigateToSection("aboutUs")}
             >
               About Us
