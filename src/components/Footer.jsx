@@ -107,7 +107,7 @@ function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-gray-700 text-center py-6 ">
-        © 2025 Dhilabs Solutions. All rights reserved.
+       © {new Date().getFullYear()} Dhilabs Solutions. All rights reserved.
       </div>
     </footer>
   );

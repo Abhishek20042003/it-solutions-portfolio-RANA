@@ -98,10 +98,10 @@ const SolutionCard = () => {
                   ))}
                 </ul>
 
-                <button className="mt-8 inline-flex items-center gap-2 text-blue-600 font-medium transition-all group-hover:gap-3">
+                {/* <button className="mt-8 inline-flex items-center gap-2 text-blue-600 font-medium transition-all group-hover:gap-3">
                   Learn More
                   <ArrowRight size={18} />
-                </button>
+                </button> */}
               </div>
             </div>
           ))}

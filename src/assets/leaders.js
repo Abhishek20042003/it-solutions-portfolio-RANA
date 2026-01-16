@@ -11,7 +11,7 @@ const leaders = [
     socials: {
       linkedin: "https://www.linkedin.com/in/neeraj-kumar-s-1288bb235/",
       twitter: "#",
-      github: "#",
+      github: "https://github.com/Neerajshukla12",
     },
   },
   {
