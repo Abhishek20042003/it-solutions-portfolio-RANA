@@ -1,8 +1,10 @@
-import React from "react";
+import React, { useContext } from "react";
+import ThemeContext from "../store/theme";
 import { ArrowRight } from "lucide-react";
 import { solutions } from "../assets/data";
 
-const SolutionCard = ({ theme }) => {
+const SolutionCard = () => {
+  const { theme } = useContext(ThemeContext);
   return (
     <section
       id="solutions"
@@ -17,11 +19,14 @@ const SolutionCard = ({ theme }) => {
             </span>
 
             <h1
-              className={`text-4xl md:text-5xl font-bold mb-6 ${
+              className={`text-4xl md:text-6xl font-bold mb-6 ${
                 theme ? "text-white" : "text-gray-900"
               }`}
             >
-              Custom Platform Development
+              Custom Platform{" "}
+              <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-800 bg-clip-text text-transparent">
+                Development
+              </span>{" "}
             </h1>
 
             <p
@@ -93,10 +98,10 @@ const SolutionCard = ({ theme }) => {
                   ))}
                 </ul>
 
-                <button className="mt-8 inline-flex items-center gap-2 text-blue-600 font-medium transition-all group-hover:gap-3">
+                {/* <button className="mt-8 inline-flex items-center gap-2 text-blue-600 font-medium transition-all group-hover:gap-3">
                   Learn More
                   <ArrowRight size={18} />
-                </button>
+                </button> */}
               </div>
             </div>
           ))}

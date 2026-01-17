@@ -7,8 +7,6 @@ import AdditionBenefits from "./components/AdditionBenefits";
 import Footer from "./components/Footer";
 
 function App() {
-  const [theme, setTheme] = useState(false);
-
   useEffect(() => {
     const hash = window.location.hash.replace("#", "");
     if (hash) {

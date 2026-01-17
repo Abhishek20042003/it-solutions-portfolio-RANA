@@ -1,71 +1,147 @@
-import React from "react";
-import { Zap } from "lucide-react";
-import Button from "./Button";
+import React, { useContext } from "react";
+import { Zap, ArrowRight } from "lucide-react";
+import { motion } from "framer-motion";
 import { navigateToSection } from "../assets/data";
+import ThemeContext from "../store/theme";
 
-const HeroSection = ({ theme }) => {
+const HeroSection = () => {
+  const { theme } = useContext(ThemeContext);
   return (
     <section
       id="hero"
-      className={`${theme ? "bg-[#070E1B]" : "bg-gray-50"} mt-6`}
+      className={`mt-6 min-h-screen flex items-center relative overflow-hidden ${theme ? "bg-black" : "bg-white"
+        }`}
     >
-      <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        {/* Left Content */}
-
-        <div>
-          <div className="inline-flex items-center gap-2 rounded-full bg-blue-100 px-5 py-2 text-blue-600">
+      <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+        {/* LEFT CONTENT */}
+        <motion.div
+          initial={{ opacity: 0, x: -40 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+        >
+          {/* Badge */}
+          <motion.div
+            whileHover={{ scale: 1.05 }}
+            className={`inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm font-medium backdrop-blur-md border ${theme
+                ? "bg-blue-500/10 text-blue-400 border-blue-500/30"
+                : "bg-blue-100 text-blue-700 border-blue-200"
+              }`}
+          >
             <Zap size={16} />
-            <span className="text-sm font-medium">Innovative IT Solutions</span>
-          </div>
+            Innovative Dhilabs Solutions
+          </motion.div>
+
           {/* Heading */}
-          <h1
-            className={`mt-6 text-4xl md:text-5xl lg:text-6xl font-bold ${
-              theme ? "text-gray-100" : "text-gray-900"
-            } leading-tight`}
+          <motion.h1
+            className={`mt-6 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight ${theme ? "text-gray-100" : "text-gray-900"
+              }`}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
           >
             Transform Your <br />
-            Business with <br />
+            <span className="bg-linear-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
+              Business
+            </span>{" "}
+            with <br />
             <span className={theme ? "text-gray-100" : "text-gray-900"}>
               Cutting-Edge
-            </span>{" "}
+            </span>
             <br />
-            Technology
-          </h1>
+            <span className="bg-linear-to-r from-violet-600 via-blue-600 to-blue-800 bg-clip-text text-transparent">
+              Technology
+            </span>{" "}
+          </motion.h1>
 
           {/* Description */}
-          <p
-            className={`mt-6  max-w-xl text-lg ${
-              theme ? "text-gray-500" : "text-gray-600"
-            }`}
+          <motion.p
+            className={`mt-6 max-w-xl text-lg ${theme ? "text-gray-400" : "text-gray-600"
+              }`}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
           >
             We deliver world-class IT services and custom software solutions
             that drive growth, efficiency, and innovation for businesses of all
             sizes.
-          </p>
+          </motion.p>
 
           {/* Buttons */}
-          <div className="mt-8 flex items-center gap-4">
-            <Button navigate={navigateToSection}>Get Started</Button>
+          <motion.div
+            className="mt-8 flex flex-wrap items-center gap-4"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+          >
+            <motion.button
+              onClick={() => navigateToSection("contact")}
+              className="group px-6 py-3 rounded-xl bg-linear-to-r from-blue-600 to-purple-600 text-white font-medium flex items-center gap-2"
+              whileHover={{ scale: 1.05, y: -2 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              Get Started
+              <ArrowRight
+                size={18}
+                className="group-hover:translate-x-1 transition"
+              />
+            </motion.button>
 
-            <button
+            <motion.button
               onClick={() => navigateToSection("services")}
-              className={`px-5 py-2 ${theme ? "text-gray-200" : "text-gray-800"}
-              ${theme ? "bg-gray-600" : "bg-gray-100"}
-               rounded-md hover:bg-blue-600`}
+              className={`px-6 py-3 rounded-xl border font-medium transition-all ${theme
+                  ? "text-gray-200 border-white/20 hover:bg-white/10"
+                  : "text-gray-800 border-gray-300 hover:border-blue-500 hover:shadow-lg"
+                }`}
+              whileHover={{ scale: 1.05, y: -2 }}
+              whileTap={{ scale: 0.95 }}
             >
               View Services
-            </button>
-          </div>
-        </div>
+            </motion.button>
+          </motion.div>
+        </motion.div>
 
-        {/* Right Image */}
-        <div className="relative">
-          <img
-            src="https://res.cloudinary.com/dqawto0z4/image/upload/v1765621063/hero_j3nmjg.jpg"
+        {/* RIGHT IMAGE */}
+        <motion.div
+          className="relative"
+          initial={{ opacity: 0, x: 40 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+        >
+          {/* Glow */}
+          {/* <motion.div */}
+          {/* // className="absolute inset-0 bg-black"
+          // animate={{ scale: [1, 1.1, 1] }}
+          // transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+          /> */}
+
+          {/* <motion.img
+            src="https://res.cloudinary.com/dqawto0z4/image/upload/v1766478151/hero_webp_dgl1yh.webp"
             alt="Hero"
-            className="mt-12 w-full h-137.5 object-cover rounded-2xl shadow-lg"
+            className="relative w-full h-auto object-cover rounded-3xl shadow-2xl border border-blue-500/20"
+            whileHover={{
+              y: -8,
+              boxShadow: "0 0 50px rgba(59,130,246,0.7)",
+            }}
+            transition={{ duration: 0.4 }}
+          /> */}
+
+          <motion.video
+            src={
+              theme
+                ? "https://res.cloudinary.com/dqawto0z4/video/upload/v1767691743/earth-rotation_gvcg6r.mp4"
+                : "https://res.cloudinary.com/dqawto0z4/video/upload/v1768594364/white-earth_huzl2z.mp4"
+            }
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="relative w-full h-auto object-cover border-none"
+    
+            whileHover={{
+              y: -8,
+            }}
           />
-        </div>
+        </motion.div>
       </div>
     </section>
   );

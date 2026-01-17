@@ -1,10 +1,12 @@
-import React, { useState } from "react";
+import React, { useState, useContext } from "react";
 import Button from "./Button";
 import { Sun, Moon, Menu, X } from "lucide-react";
 import { navigateToSection } from "../assets/data";
+import ThemeContext from "../store/theme";
 
-function Navbar({ theme, setTheme }) {
-  const [open, setOpen] = useState(false); // ⭐ added
+function Navbar() {
+  const [open, setOpen] = useState(false);
+  const { theme } = useContext(ThemeContext);
 
   return (
     <nav
@@ -15,17 +17,25 @@ function Navbar({ theme, setTheme }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* LOGO */}
-          <div className="flex items-center">
-            <div className="w-10 h-10 bg-linear-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">DLS</span>
+          <div
+            className="flex items-center cursor-pointer"
+            onClick={() => navigateToSection("hero")}
+          >
+            <div className="flex items-center gap-3 cursor-pointer">
+              <img
+                src="https://res.cloudinary.com/dqawto0z4/image/upload/v1767691631/logo_crop_vjfjnf.png"
+                alt="Dhilabs Logo"
+                className="w-30 h-30 object-contain rounded-md"
+              />
+
+              <div
+                className={`text-xl font-bold tracking-wide whitespace-nowrap
+      ${theme ? "text-gray-100" : "text-gray-800"}
+      hover:text-blue-600 transition-colors duration-300`}
+              >
+                Dhilabs Solutions
+              </div>
             </div>
-            <span
-              className={`ml-3 font-bold text-xl ${
-                theme ? "text-gray-100" : "text-black"
-              }`}
-            >
-              DhiLabs Solutions
-            </span>
           </div>
 
           {/* Desktop Navigation */}
@@ -67,7 +77,7 @@ function Navbar({ theme, setTheme }) {
             </button>
 
             {/* Theme Toggle */}
-            <Button aria-label="Toggle theme" addTheme={setTheme}>
+            <Button aria-label="Toggle theme">
               {!theme ? (
                 <Sun className="h-5 w-5" />
               ) : (
@@ -75,7 +85,7 @@ function Navbar({ theme, setTheme }) {
               )}
             </Button>
 
-            <Button naviagate={navigateToSection}>Get a Quote</Button>
+            <Button navigate={navigateToSection}>Get a Quote</Button>
           </div>
 
           {/* Mobile Hamburger */}
@@ -94,14 +104,15 @@ function Navbar({ theme, setTheme }) {
         <div
           className={`md:hidden ${
             theme ? "bg-gray-900" : "bg-white"
-          } shadow-lg`}
+          } shadow-lg ${theme ? "text-white" : "text-balck"}  `}
         >
-          <div className="flex flex-col gap-4 px-6 py-6">
+          <div className="flex flex-col gap-4 px-6 py-6 ">
             <button
               onClick={() => {
                 navigateToSection("hero");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               Home
             </button>
@@ -111,6 +122,7 @@ function Navbar({ theme, setTheme }) {
                 navigateToSection("services");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               Services
             </button>
@@ -120,6 +132,7 @@ function Navbar({ theme, setTheme }) {
                 navigateToSection("solutions");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               Solutions
             </button>
@@ -129,15 +142,17 @@ function Navbar({ theme, setTheme }) {
                 navigateToSection("aboutUs");
                 setOpen(false);
               }}
+              className="hover:font-bold "
             >
               About
             </button>
+            <div className="flex justify-around">
+              <Button aria-label="Toggle theme">
+                {!theme ? <Sun /> : <Moon />}
+              </Button>
 
-            <Button aria-label="Toggle theme" addTheme={setTheme}>
-              {!theme ? <Sun /> : <Moon />}
-            </Button>
-
-            <Button naviagate={navigateToSection}>Get a Quote</Button>
+              <Button navigate={navigateToSection}>Get a Quote</Button>
+            </div>
           </div>
         </div>
       )}
