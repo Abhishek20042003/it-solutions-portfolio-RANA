@@ -3,9 +3,16 @@ import Navbar from "./components/Navbar";
 import HeroSection from "./components/HeroSection";
 import ServiceCard from "./components/ServiceCard";
 import SolutionCard from "./components/SolutionCard";
-import AdditionBenefits from "./components/AdditionBenefits";
 import Footer from "./components/Footer";
 
+import AdditionBenefits from "./components/AdditionBenefits";
+import AboutUs from "./components/AboutUs";
+import OurProcess from "./components/OurProcess";
+import ContactSection from "./components/ContactSection";
+import TechnologyStack from "./components/TechnologyStack";
+import LeadershipSection from "./components/LeadershipSection.jsx";
+import ThemeProvider from "./components/ThemeProvider.jsx";
+import Testimonials from "./components/Testimonials.jsx";
 function App() {
   useEffect(() => {
     const hash = window.location.hash.replace("#", "");
@@ -20,12 +27,20 @@ function App() {
 
   return (
     <div>
-      <Navbar />
-      <HeroSection />
-      <ServiceCard />
-      <SolutionCard />
-      <AdditionBenefits />
-      <Footer />
+      <ThemeProvider>
+        <Navbar />
+        <HeroSection />
+        <ServiceCard />
+        <TechnologyStack />
+        <AdditionBenefits />
+        <SolutionCard />
+        <Testimonials theme="white" />
+        <AboutUs />
+        <OurProcess />
+        <LeadershipSection />
+        <ContactSection />
+        <Footer />
+      </ThemeProvider>
     </div>
   );
 }

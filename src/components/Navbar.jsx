@@ -2,10 +2,11 @@ import React, { useState, useContext } from "react";
 import Button from "./Button";
 import { Sun, Moon, Menu, X } from "lucide-react";
 import { navigateToSection } from "../assets/data";
-import ThemeContext from "../store/theme";
+import ThemeContext from "../store/theme.js";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
+
   const { theme } = useContext(ThemeContext);
 
   return (
