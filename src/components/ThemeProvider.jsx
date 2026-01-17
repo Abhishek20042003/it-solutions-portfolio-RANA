@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import ThemeContext from "../store/theme";
+import ThemeContext from "../store/theme.js";
+
 function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(true);
   function toggleTheme() {
