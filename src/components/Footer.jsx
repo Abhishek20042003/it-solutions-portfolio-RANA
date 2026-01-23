@@ -24,7 +24,7 @@ function Footer() {
               <img
                 src="https://res.cloudinary.com/dqawto0z4/image/upload/v1767691631/logo_crop_vjfjnf.png"
                 alt="Dhilabs Logo"
-                className="w-30 h-30 object-contain rounded-md"
+                className="w-10 h-10 object-contain rounded-md"
               />
             </div>
             <h2 className="text-2xl font-semibold ">Dhilabs Solutions </h2>
@@ -107,7 +107,7 @@ function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-gray-700 text-center py-6 ">
-       © {new Date().getFullYear()} Dhilabs Solutions. All rights reserved.
+        © {new Date().getFullYear()} Dhilabs Solutions. All rights reserved.
       </div>
     </footer>
   );

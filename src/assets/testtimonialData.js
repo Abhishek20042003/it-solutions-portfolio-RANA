@@ -1,6 +1,6 @@
 const testimonials = [
   {
-    name: "Daniel Wilson",
+    name: "Vishal Kumar",
     role: "CTO",
     feedback:
       "Reliable, professional, and technically strong. Dhilabs Solutions is our go-to tech partner.",
@@ -17,7 +17,7 @@ const testimonials = [
   },
 
   {
-    name: "Ananya Kapoor",
+    name: "Aman Shivay",
     role: "Product Manager",
     company: "NeoCommerce",
     feedback:
@@ -36,7 +36,7 @@ const testimonials = [
     rating: 4,
   },
   {
-    name: "James Anderson",
+    name: "Nitesh Arya",
     role: "Product Manager",
     company: "TechNova",
     feedback:
@@ -46,7 +46,7 @@ const testimonials = [
     rating: 5,
   },
   {
-    name: "Priya Nair",
+    name: "Akshay Sinha",
     role: "Digital Transformation Lead",
     company: "Enterprise Solutions Ltd.",
     feedback:
